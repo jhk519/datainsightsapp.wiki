@@ -10,7 +10,10 @@
 
 **Manual/Overview Links**
 [DB Manager Page](https://github.com/jhk519/datainsightsapp/wiki/DB-Manager-Overview)
+
 [Settings Page](https://github.com/jhk519/datainsightsapp/wiki/Settings-Manager-Overview)
+
 [Product Viewer Page](https://github.com/jhk519/datainsightsapp/wiki/Product-Viewer-Overview)
+
 [Analysis Page](https://github.com/jhk519/datainsightsapp/wiki/Analysis-Page-Overview)
 
