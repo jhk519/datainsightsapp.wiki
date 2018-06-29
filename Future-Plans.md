@@ -44,6 +44,7 @@
 1. Mis-alignment of dates when mixing certain queries together in the same search.   **(In-Development)**
 2. Some searches using both axes do not appear properly in data table
 3. Auto-search on Query Change not working  **(In-Development)**
+4. App should disable query if user requests Product Filter but cannot apply to query
 
 ### Back-End
 1. Full integration of ttk.Style
