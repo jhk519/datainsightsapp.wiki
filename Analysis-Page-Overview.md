@@ -1,6 +1,9 @@
 # Analysis Page Overview
 
-The Analysis Page allows users to search for metrics and view/export graphs and excels of the results
+The Analysis Page allows users to search for queries and view/export graphs and excels of the results
+
+The graph can plot data on both the "Left" Y-Axis and the "Right" Y-Axis. This allows users to plot
+queries that use different metrics/units to be plotted on the same X-Axis. 
 
 ### Date Range
  - Users are required to input a "start" and "end" date to gather search data from
