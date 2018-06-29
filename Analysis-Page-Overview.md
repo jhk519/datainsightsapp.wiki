@@ -23,11 +23,14 @@ The Analysis Page allows users to search for metrics and view/export graphs and 
  - Clicking on the "L" or "R" button next to a query will result in that query being added to either the 
 	left or right axis. 
 	
-	
+
  - Users can remove queries from either axis at any time, and the query menu will update accordingly
 
 
  - Users can change the color of line of any query	
+
+ - If user leaves "Left Axis" empty of queries, but has one or more query in "Right Axis", the app will
+   automatically move those queries to the "Left Axis" when plotting. 
 
 **Queries may have their "L" or "R" buttons disabled if they do not meet requires to be added as a new query**:
  - In ANY axis, new query's X-Axis type MUST match any already-selected query's X-Axis type, e.g. "Date Range"
