@@ -39,11 +39,11 @@ queries that use different metrics/units to be plotted on the same X-Axis.
  - In ANY axis, new query's X-Axis type MUST match any already-selected query's X-Axis type, e.g. "Date Range"
  - In TARGET axis, new query's Y-Axis type (e.g. # of Visitors) must match already selected queries 
  
-For example, if I already have "Visitors Mobile" in the Right-Axis, I can add "Visitors App" but not
-"Revenue" because they use different metrics (visitors vs dollars).
+    For example, if I already have "Visitors Mobile" in the Right-Axis, I can add "Visitors App" but not
+    "Revenue" because they use different metrics (visitors vs dollars).
 
-However, because Revenue and Visitor queries both use "Date Range", they can still be plotted on 
-separate Axes.
+    However, because Revenue and Visitor queries both use "Date Range", they can still be plotted on 
+    separate Axes.
 
 
  **Note** that queries do not need to be from the same category to be plotted
