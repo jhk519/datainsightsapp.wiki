@@ -9,6 +9,7 @@
 [Future Plans](https://github.com/jhk519/datainsightsapp/wiki/Future-Plans)
 
 **Manual/Overview Links**
+
 [DB Manager Page](https://github.com/jhk519/datainsightsapp/wiki/DB-Manager-Overview)
 
 [Settings Page](https://github.com/jhk519/datainsightsapp/wiki/Settings-Manager-Overview)
