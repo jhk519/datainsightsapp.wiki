@@ -31,6 +31,8 @@
 12. Can set online automatic loading and URL
 13. Proper naming of settings, queries **(In-Development)**
 14. Allow user to filter by X-Axis Type in Search Input  **(In-Development)**
+15. Allow users to "drag and drop" queries to the axis, AND/OR allow users to type query with auto-fill dropdown
+    similar to Excel's formula completion. 
 
 ### Queries
 1. Sales Event-Related Queries
