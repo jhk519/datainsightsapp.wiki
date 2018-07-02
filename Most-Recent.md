@@ -13,6 +13,7 @@
 (June 6th minus X Days) to (June 10th minus X Days)
 
 **Minor UX Features**
+ - Product Code filter now uses a checkbutton to toggle using the filter. Queries will automatically update and be disabled if the query cannot handle filtering by product
  - Raise error if date range is beyond available data (In-Progress)
  - Proper naming of settings, queries (e.g. auto_name_exports -> "Automatically Name Exports") (In-Progress)
  - Allow user to filter by X-Axis Type in Search Input (In-Progress)
@@ -24,7 +25,6 @@
 **Known Bugs**
  - Mis-alignment of dates when mixing certain queries together in the same search.  (In-Progress)
  - Some searches using both axes do not appear properly in data table (In-Progress)
- - App should disable query if user requests Product Filter but cannot apply to query (In-Progress)
  - Fixed same colors being defaults for both axis
  - Auto-search on Query Change not working 
  - Fixed color-chooser not working
