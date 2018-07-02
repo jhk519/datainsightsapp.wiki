@@ -8,7 +8,7 @@
 
 [Future Plans](https://github.com/jhk519/datainsightsapp/wiki/Future-Plans)
 
-[ARCHIVE - Changelog < 0.2.9.6)(https://github.com/jhk519/datainsightsapp/wiki/Archive-Changelog-Pre-v0.2.9.6)
+[ARCHIVE - Changelog < 0.2.9.6](https://github.com/jhk519/datainsightsapp/wiki/Changelog)
 
 **Manual/Overview Links**
 
