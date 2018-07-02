@@ -19,7 +19,6 @@
  - Allow user to filter by X-Axis Type in Search Input (In-Progress)
 
 **Queries**
- - Average Purchase Value per Order Number (In-Progress)
  - Customer Scatterplot based on total orders in X vs Y time period (In-Progress)
 
 **Known Bugs**
