@@ -11,10 +11,11 @@
 	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png or pdf. 
 	 - Users will be able to send the current search result to multi-graph page
 	 - Users will be able to set one or more "searches" to automatically run and add to multi-graph page
-3. In product viewer page, allow search by terms other than product-code
+3. In Product Viewer page, allow search by terms other than product-code
 4. Create "automated" date scroll feature so users can see progress over time. 
 5. Allow users to edit "header-translations" for DB-import
 6. Implement proper inputs for setting (date selector, folder selector) and validation for Settings page
+7. Allow users to export an Excel of customers who purchased a product in Product Viewer.
 
 ### Minor UX Features
 1. Allow user to choose type and style of graph for some queries
