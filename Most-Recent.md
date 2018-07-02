@@ -25,6 +25,7 @@
  - Mis-alignment of dates when mixing certain queries together in the same search. 
  - Some searches using both axes do not appear properly in data table
  - Auto-search on Query Change not working 
+ - Fixed color-chooser not working
 -----------
 
 ## *Latest Release*
