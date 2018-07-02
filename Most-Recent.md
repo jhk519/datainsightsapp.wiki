@@ -14,7 +14,7 @@
 
 **Minor UX Features**
  - Product Code filter now uses a checkbutton to toggle using the filter. Queries will automatically update and be disabled if the query cannot handle filtering by product
- - Raise error if date range is beyond available data (In-Progress)
+ - Raise error if date range is beyond available data
  - Proper naming of settings, queries (e.g. auto_name_exports -> "Automatically Name Exports") (In-Progress)
  - Allow user to filter by X-Axis Type in Search Input (In-Progress)
 
