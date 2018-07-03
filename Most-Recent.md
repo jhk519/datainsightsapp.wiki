@@ -1,6 +1,21 @@
 ## *In-Development*
-**Development Build**: v0.2.10.0
+**Version**: v0.2.10.0
+**Release Date (Estimated)**: 2018/07/04
 
+#### Notes:
+
+**Major UX Implementations**
+
+
+**Minor UX Features**
+
+
+**Known Bugs**
+
+-----------
+
+## *Latest Release*
+**Version**: v0.2.10.0
 **Release Date (Estimated)**: 2018/07/04
 
 #### Notes:
@@ -21,10 +36,11 @@
  - Fixed same colors being defaults for both axis
  - Auto-search on Query Change not working 
  - Fixed color-chooser not working
------------
 
-## *Latest Release*
-**Release Version**: v0.2.9.6
+----------
+
+## *Previous Release*
+**Version**: v0.2.9.6
 **Release Date**: 2018/06/29
 
 #### Notes:
@@ -34,21 +50,3 @@
 
 **Minor UX Features**
  - When user downloads DB from online, progress bar is now shown
-
-----------
-
-## *Previous Release*
-**Release Version**: v0.2.9.5
-**Release Date**: 2018/06/27
-
-#### Notes:
-**Major UX Implementations**
- - Settingsmanager now enables live update of user's settings such as export directory
- 
-**Minor UX Features**
- - Color choices no longer "reset" when changing metrics or scopes
- - Settingsmanager now enables live update of user's settings such as export directory
- 
-**Back-End**
- - Full refactoring and implementation of a 'M-VC' framework for project's widgets. Future phase will separate the View and Controller to become fully
- 'M-V-C"-like. 
