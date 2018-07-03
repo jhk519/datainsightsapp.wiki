@@ -1,5 +1,31 @@
 ## Changelog
 
+### **Release Version**: v0.2.10.0
+
+Release Date: 2018/07/03
+
+#### Notes:
+
+**Major UX Implementations**
+ - Allow user to mirror queries from same period X days back
+	 - For example, if user searches for total orders from June 6th to June 10th, user may request to add a "mirror" of total_orders from
+(June 6th minus X Days) to (June 10th minus X Days)
+
+**Minor UX Features**
+ - Product Code filter now uses a checkbutton to toggle using the filter. Queries will automatically update and be disabled if the query cannot handle filtering by product
+ - Raise error if date range is beyond available data
+ - Proper naming of queries (e.g. average_order_size => Average Order Size")
+
+**Known Bugs**
+ - Mis-alignment of dates when mixing certain queries together in the same search.
+ - Some searches using both axes do not appear properly in data table
+ - Fixed same colors being defaults for both axis
+ - Auto-search on Query Change not working 
+ - Fixed color-chooser not working
+
+-----
+
+
 ### **Release Version**: v0.2.9.6
 
 **Release Date**: 2018/06/29
