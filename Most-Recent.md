@@ -1,6 +1,6 @@
 ## *In-Development*
 **Version**: v0.2.10.1
-**Release Date (Estimated)**: 2018/07/04
+**Release Date (Estimated)**: 2018/07/05
 
 #### Notes:
 
