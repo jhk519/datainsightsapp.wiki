@@ -5,15 +5,16 @@
 #### Notes:
 
 **Major UX Implementations**
-
+ - Implement proper inputs for setting (date selector, folder selector) and validation for Settings page **In-Development**
 
 **Minor UX Features**
  - When user opens calendar, move to month of current selection **In-Development**
  - Represent available queries in alphabetical order
 
-
 **Known Bugs**
 
+**Back-End**
+ - Create parent class for all project widgets (note: should integrate above popup class) **In-Development**
 -----------
 
 ## *Latest Release*
