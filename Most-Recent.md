@@ -8,6 +8,8 @@
 
 
 **Minor UX Features**
+ - When user opens calendar, move to month of current selection **In-Development**
+ - Represent available queries in alphabetical order
 
 
 **Known Bugs**
