@@ -34,6 +34,7 @@
 14. Allow user to filter by X-Axis Type in Search Input  **(In-Development)**
 15. Allow users to "drag and drop" queries to the axis, AND/OR allow users to type query with auto-fill dropdown
     similar to Excel's formula completion. 
+16. Allow users to force y-axis range from 0 (or a custom point)
 
 ### Queries
 1. Sales Event-Related Queries
