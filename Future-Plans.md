@@ -36,7 +36,7 @@
 2. Customer Scatterplot based on total orders in X vs Y time period  **(In-Development)**
 3. Get rate of return purchase based on item of first order
 4. Referral Data-Related Queries
-5. Average Purchase Value per Order Number  **(In-Development)**
+5. Average Purchase Value per Order Number
 6. Conversion Rate 
 
 ### Known Bugs
