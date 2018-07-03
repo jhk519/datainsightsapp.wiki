@@ -1,12 +1,9 @@
 # List of changes planned by category (in no particular order)
 
 ### Databases, New and Changes
-1. Customer DB **(In-Development)**
+1. Customer DB
 
 ### Major UX Implementations
-1. Allow user to mirror queries from same period X days back **(In-Development)**
- 	- For example, if user searches for total orders from June 6th to June 10th, user may request to add a "mirror" of total_orders from
-(June 6th minus X Days) to (June 10th minus X Days)
 2. Allow user to store multiple graphs into a single "document" for export.
 	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png or pdf. 
 	 - Users will be able to send the current search result to multi-graph page
@@ -25,13 +22,11 @@
 5. When user opens calendar, move to month of current selection
 6. Merge both start and end calenders into single calendar 
 7. Prevent moving past limits of graph (e.g. <0)
-8. Raise error if date range is beyond available data  **(In-Development)**
 9. In product viewer, prevent multiple buttons for the same color to appear
 10. When exporting search results, include product code if used as filter for search
 11. Allow users to click on product code in top-ten-ranking graphs to view in product-viewer
 12. Can set online automatic loading and URL
-13. Proper naming of settings, queries **(In-Development)**
-14. Allow user to filter by X-Axis Type in Search Input  **(In-Development)**
+14. Allow user to filter by X-Axis Type in Search Input 
 15. Allow users to "drag and drop" queries to the axis, AND/OR allow users to type query with auto-fill dropdown
     similar to Excel's formula completion. 
 16. Allow users to force y-axis range from 0 (or a custom point)
@@ -45,10 +40,7 @@
 6. Conversion Rate 
 
 ### Known Bugs
-1. Mis-alignment of dates when mixing certain queries together in the same search.   **(In-Development)**
-2. Some searches using both axes do not appear properly in data table
-3. Auto-search on Query Change not working  **(In-Development)**
-4. App should disable query if user requests Product Filter but cannot apply to query **(In-Development)**
+1. None
 
 ### Back-End
 1. Full integration of ttk.Style
