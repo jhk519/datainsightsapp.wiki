@@ -5,7 +5,7 @@
 
 #### Notes:
 **Databases, New and Changes**
- - Customer DB
+ - Customer DB (In-Progress)
 
 **Major UX Implementations**
  - Allow user to mirror queries from same period X days back (In-Progress)
