@@ -22,7 +22,7 @@
  - Customer Scatterplot based on total orders in X vs Y time period (In-Progress)
 
 **Known Bugs**
- - Mis-alignment of dates when mixing certain queries together in the same search.  (In-Progress)
+ - Mis-alignment of dates when mixing certain queries together in the same search.
  - Some searches using both axes do not appear properly in data table (In-Progress)
  - Fixed same colors being defaults for both axis
  - Auto-search on Query Change not working 
