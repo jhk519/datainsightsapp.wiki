@@ -6,6 +6,10 @@
 
 **Major UX Implementations**
  - Implement proper inputs for setting (date selector, folder selector) and validation for Settings page **In-Development**
+ - Allow user to store multiple graphs into a single "document" for export. **In-Development**
+	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png or pdf. 
+	 - Users will be able to send the current search result to multi-graph page
+	 - Users will be able to set one or more "searches" to automatically run and add to multi-graph page
 
 **Minor UX Features**
  - When user opens calendar, move to month of current selection **In-Development**
@@ -15,6 +19,7 @@
 
 **Back-End**
  - Create parent class for all project widgets (note: should integrate above popup class) **In-Development**
+ - Comprehensive coverage of debug logging **In-Development**
 -----------
 
 ## *Latest Release*
