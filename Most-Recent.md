@@ -23,7 +23,7 @@
 
 **Known Bugs**
  - Mis-alignment of dates when mixing certain queries together in the same search.
- - Some searches using both axes do not appear properly in data table (In-Progress)
+ - Some searches using both axes do not appear properly in data table
  - Fixed same colors being defaults for both axis
  - Auto-search on Query Change not working 
  - Fixed color-chooser not working
