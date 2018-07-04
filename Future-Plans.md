@@ -50,3 +50,6 @@
 5. Create generic pop-up class
 6. Create parent class for all project widgets (note: should integrate above popup class)
 7. Comprehensive coverage of debug logging
+
+### Misc.
+1. Improved Manual on Wiki
