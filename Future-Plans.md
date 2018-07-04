@@ -30,6 +30,7 @@
 15. Allow users to "drag and drop" queries to the axis, AND/OR allow users to type query with auto-fill dropdown
     similar to Excel's formula completion. 
 16. Allow users to force y-axis range from 0 (or a custom point)
+17. Add descriptions to settings 
 
 ### Queries
 1. Sales Event-Related Queries
