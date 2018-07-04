@@ -54,3 +54,5 @@ on the same graph!
  - User can export results as ".png" graph or excel 
  - If user selects "Auto Search on Query Change?", search results will automatically be requested whenever
  	a query is added (In-Development)
+
+[Export Graph Result](https://www.google.com/search?q=slay+the+spire&oq=slay+the+spirhttps://github.com/jhk519/datainsightsapp/blob/master/wiki_images/Order%20Size%20(Part-Orders)%20vs%20Order%20Value%20(KRW)180704-1643.png)
