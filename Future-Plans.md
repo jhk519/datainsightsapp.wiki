@@ -4,7 +4,7 @@
 1. Customer DB
 
 ### Major UX Implementations
-2. Allow user to store multiple graphs into a single "document" for export.
+2. Allow user to store multiple graphs into a single "document" for export. **(In-Development)**
 	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png or pdf. 
 	 - Users will be able to send the current search result to multi-graph page
 	 - Users will be able to set one or more "searches" to automatically run and add to multi-graph page
@@ -19,7 +19,7 @@
 2. Allow export of ALL databases as a single .db file with multiple tables
 3. Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 4. Highlight holidays in calendars
-5. When user opens calendar, move to month of current selection
+5. When user opens calendar, move to month of current selection **(In-Development)**
 6. Merge both start and end calenders into single calendar 
 7. Prevent moving past limits of graph (e.g. <0)
 9. In product viewer, prevent multiple buttons for the same color to appear
@@ -48,9 +48,9 @@
 2. Consider re-tooling build functions so that they return a widget rather than create one "in-place"
 3. Convert matplotlib to a proper date-series graph if x-axis-type is date range
 4. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.  **(In-Development)**
-5. Create generic pop-up class
-6. Create parent class for all project widgets (note: should integrate above popup class)
-7. Comprehensive coverage of debug logging
+5. Create generic pop-up class 
+6. Create parent class for all project widgets (note: should integrate above popup class) **(In-Development)**
+7. Comprehensive coverage of debug logging **(In-Development)**
 
 ### Misc.
 1. Improved Manual on Wiki
