@@ -33,7 +33,7 @@
 
 ### Queries
 1. Sales Event-Related Queries
-2. Customer Scatterplot based on total orders in X vs Y time period  **(In-Development)**
+2. Customer Scatterplot based on total orders in X vs Y time period
 3. Get rate of return purchase based on item of first order
 4. Referral Data-Related Queries
 5. Average Purchase Value per Order Number
@@ -46,7 +46,7 @@
 1. Full integration of ttk.Style
 2. Consider re-tooling build functions so that they return a widget rather than create one "in-place"
 3. Convert matplotlib to a proper date-series graph if x-axis-type is date range
-4. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes. 
+4. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.  **(In-Development)**
 5. Create generic pop-up class
 6. Create parent class for all project widgets (note: should integrate above popup class)
 7. Comprehensive coverage of debug logging
