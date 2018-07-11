@@ -31,6 +31,7 @@
     similar to Excel's formula completion. 
 16. Allow users to force y-axis range from 0 (or a custom point)
 17. Add proper titles and descriptions to settings 
+18. Allow user to rewrite graph's title
 
 ### Queries
 1. Sales Event-Related Queries
