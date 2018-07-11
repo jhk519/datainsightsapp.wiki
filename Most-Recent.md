@@ -13,6 +13,7 @@
 
 **Minor UX Features**
  - When user opens calendar, move to month of current selection **In-Development**
+ - For settings page, make it clear what "section" each setting belongs to **In-Development**
  - Represent available queries in alphabetical order
  - Minor adjustments to search layout
 
