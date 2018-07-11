@@ -51,7 +51,7 @@
 6. Create parent class for all project widgets (note: should integrate above popup class) **(In-Development)**
 7. Comprehensive coverage of debug logging **(In-Development)**
 8. Restructure settingsmanager process (and in effect, all related settings in other pages) so that there is a singular 
-source of "truth" of what settings exist, which can be modified by user, etc. 
+source of "truth" of what settings exist, which can be modified by user, etc. Another issue, because ini lowercases everything, and because it is settingmanager's single source of information, all the titles appear as lower case. 
 
 ### Misc.
 1. Improved Manual on Wiki
