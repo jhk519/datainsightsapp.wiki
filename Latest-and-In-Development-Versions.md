@@ -13,7 +13,6 @@
 
 **Minor UX Features**
  - If user changes default colors in settings, automatically change the colors in AnalysisPage
- - When user opens calendar, move to month of current selection **In-Development**
  - For settings page, make it clear what "section" each setting belongs to
  - Represent available queries in alphabetical order
  - Minor adjustments to search layout
