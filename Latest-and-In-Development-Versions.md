@@ -20,9 +20,7 @@
 **Known Bugs**
 
 **Back-End**
- - Create parent class for all project widgets (note: should integrate above popup class) **In-Development**
  - Comprehensive coverage of debug logging **In-Development**
- - Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.  **(In-Development)**
 -----------
 
 ## *Latest Release*
