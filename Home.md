@@ -2,7 +2,7 @@
 
 **Development Information Links**
 
-[Latest and In-Development Version](https://github.com/jhk519/datainsightsapp/wiki/Most-Recent)
+[Latest and In-Development Version](https://github.com/jhk519/datainsightsapp/wiki/Latest-and-In-Development-Versions)
 
 [Past Versions](https://github.com/jhk519/datainsightsapp/wiki/Past-Updates)
 
