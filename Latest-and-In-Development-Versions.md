@@ -9,6 +9,7 @@
 
 **Major UX Implementations**
  - Implement proper inputs for setting (date selector, folder selector) and validation for Settings page 
+ - Allow users to export an Excel of customers who purchased a product in Product Viewer. **In-Development**
 
 **Minor UX Features**
  - If user changes default colors in settings, automatically change the colors in AnalysisPage
