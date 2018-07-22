@@ -24,6 +24,9 @@
 **Known Bugs**
 
 **Back-End**
+1. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.
+5. Create generic pop-up class 
+6. Create parent class for all project widgets (note: should integrate above popup class) 
 
 -----------
 
