@@ -1,6 +1,27 @@
 ## *In-Development*
-**Version**: v0.2.10.1
-**Release Date (Estimated)**: 2018/07/13
+**Version**: v0.2.11.0
+**Release Date**: In-Development
+
+#### Notes:
+
+**Databases, New and Changes**
+
+
+**Major UX Implementations**
+
+
+**Minor UX Features**
+
+
+**Known Bugs**
+
+**Back-End**
+
+-----------
+
+## *Latest Release*
+**Version**: v0.2.10.7
+**Release Date**: 2018/07/22
 
 #### Notes:
 
@@ -20,10 +41,11 @@
 **Known Bugs**
 
 **Back-End**
- - Comprehensive coverage of debug logging **In-Development**
------------
+ - Comprehensive coverage of debug logging
 
-## *Latest Release*
+----------
+
+## *Previous Release*
 **Version**: v0.2.10.0
 **Release Date (Estimated)**: 2018/07/04
 
@@ -45,17 +67,3 @@
  - Fixed same colors being defaults for both axis
  - Auto-search on Query Change not working 
  - Fixed color-chooser not working
-
-----------
-
-## *Previous Release*
-**Version**: v0.2.9.6
-**Release Date**: 2018/06/29
-
-#### Notes:
-**Major UX Implementations**
- - Analysis Page control panel has been overhauled with new UX/UI, and also paves way for
- upcoming "mirror comparison" feature. 
-
-**Minor UX Features**
- - When user downloads DB from online, progress bar is now shown
