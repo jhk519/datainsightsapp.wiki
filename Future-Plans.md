@@ -13,6 +13,7 @@
 
 ### Minor UX Features
 1. Allow user to choose type and style of graph for some queries
+2. Change "Hold-Y on Date Change" to a "Hold Y" option for Searches, and a "Search on Date Change" option for Dates
 2. Allow export of ALL databases as a single .db file with multiple tables
 3. Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 4. Highlight holidays in calendars
