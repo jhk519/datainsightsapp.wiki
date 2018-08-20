@@ -1,6 +1,7 @@
 # List of changes planned by category (in no particular order)
 
 ### Databases, New and Changes
+1. Merge import of shipping_data to order_data, temporarily remove return and cancel until we get Excels, and deleting Sellmate DB configs. 
 
 ### Major UX Implementations
 2. Allow user to store multiple graphs into a single "document" for export. 
