@@ -17,7 +17,7 @@
 18. Allow user to rewrite graph's title
 
 **Minor UX Features**
-1. Allow user to clear all queries from an axis panels. 
+1. Allow user to clear all queries from an axis panels. *COMPLETE*
 
 **Queries**
 1. Customer Scatterplot based on total orders in X vs Y time period
