@@ -9,14 +9,15 @@
 
 **Major UX Implementations**
 1. Allow user to store multiple graphs into a single "document" for export. 
-	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png or pdf. 
-	 - Users will be able to send the current search result to multi-graph page
+	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png *COMPLETE*
+	 - Users will be able to send the current search result to multi-graph page *COMPLETE*
 3. In Product Viewer page, allow search by terms other than product-code
 4. Create "automated" date scroll feature so users can see progress over time.
 5. When user opens calendar, move to month of current selection 
 18. Allow user to rewrite graph's title
 
 **Minor UX Features**
+1. Allow user to clear all queries from an axis panels. 
 
 **Queries**
 1. Customer Scatterplot based on total orders in X vs Y time period
