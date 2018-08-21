@@ -5,7 +5,8 @@
 #### Notes:
 
 **Databases, New and Changes**
-
+1. Change DB generation from folder selection to single/multiple file selection.
+2. Change Order DB to pull cancel_status and respective queries. 
 
 **Major UX Implementations**
 1. Allow user to store multiple graphs into a single "document" for export. 
