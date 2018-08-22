@@ -1,13 +1,11 @@
 # List of changes planned by category (in no particular order)
 
 ### Databases, New and Changes
-1. Merge import of shipping_data to order_data, temporarily remove return and cancel until we get Excels, and deleting Sellmate DB configs. 
 
 ### Major UX Implementations
-2. Allow user to store multiple graphs into a single "document" for export. 
-	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png or pdf. 
-	 - Users will be able to send the current search result to multi-graph page
-	 - Users will be able to set one or more "searches" to automatically run and add to multi-graph page
+1. Allow Users to configure preset searches for multigraph
+1. Allow users to rearrange multigraphs
+1. Allow users to export to pdf
 3. In Product Viewer page, allow search by terms other than product-code
 4. Create "automated" date scroll feature so users can see progress over time. 
 5. Allow users to edit "header-translations" for DB-import
@@ -27,7 +25,6 @@
 10. When exporting search results, include product code if used as filter for search
 11. Allow users to click on product code in top-ten-ranking graphs to view in product-viewer
 12. Can set online automatic loading and URL
-14. Allow user to filter by X-Axis Type in Search Input 
 15. Allow users to "drag and drop" queries to the axis, AND/OR allow users to type query with auto-fill dropdown
     similar to Excel's formula completion. 
 16. Allow users to force y-axis range from 0 (or a custom point)
