@@ -42,6 +42,7 @@
 
 ### Back-End
 1. Full integration of ttk.Style
+2. AppWidgets should receive configs directly from settings (via ControllerApp) or some other better way
 2. Consider re-tooling build functions so that they return a widget rather than create one "in-place"
 3. Convert matplotlib to a proper date-series graph if x-axis-type is date range
 4. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.
