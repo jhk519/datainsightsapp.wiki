@@ -5,17 +5,18 @@
 #### Notes:
 
 **Databases, New and Changes**
-1. Change DB generation from folder selection to single/multiple file selection.
-2. Change Order DB to pull cancel_status and respective queries. 
+1. Change DB generation from folder selection to single/multiple file selection.*COMPLETE*
+2. Change Order DB to pull cancel_status and respective queries. *COMPLETE*
 
 **Major UX Implementations**
-1. Allow user to store multiple graphs into a single "document" for export. 
+1. Allow user to store multiple graphs into a single "document" for export. *COMPLETE*
 	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png *COMPLETE*
 	 - Users will be able to send the current search result to multi-graph page *COMPLETE*
-3. In Product Viewer page, allow search by terms other than product-code
-4. Create "automated" date scroll feature so users can see progress over time.
+3. In Product Viewer page, allow search by terms other than product-code *COMPLETE*
 5. When user opens calendar, move to month of current selection 
 18. Allow user to rewrite graph's title
+1. Allow users to rearrange multigraphs
+1. Allow Users to configure preset searches for multigraph
 
 **Minor UX Features**
 1. Allow user to clear all queries from an axis panels. *COMPLETE*
@@ -26,7 +27,7 @@
 **Known Bugs**
 
 **Back-End**
-1. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.
+1. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes. *COMPLETE*
 5. Create generic pop-up class *COMPLETE*
 6. Create parent class for all project widgets (note: should integrate above popup class) *COMPLETE*
 
