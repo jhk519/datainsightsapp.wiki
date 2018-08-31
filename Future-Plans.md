@@ -7,21 +7,15 @@
 1. Allow users to rearrange multigraphs
 1. Allow users to export to pdf
 3. In Product Viewer page, allow search by terms other than product-code
-4. Create "automated" date scroll feature so users can see progress over time. 
-5. Allow users to edit "header-translations" for DB-import
 
 ### Minor UX Features
 1. Allow user to highlight event dates on graph
 1. Allow user to highlight weekends on graph
 1. Allow user to choose type and style of graph for some queries
-2. Change "Hold-Y on Date Change" to a "Hold Y" option for Searches, and a "Search on Date Change" option for Dates
-2. Allow export of ALL databases as a single .db file with multiple tables
 3. Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 4. Highlight holidays in calendars
 5. When user opens calendar, move to month of current selection 
 6. Merge both start and end calendars into single calendar 
-7. Prevent moving past limits of graph (e.g. <0)
-9. In product viewer, prevent multiple buttons for the same color to appear
 10. When exporting search results, include product code if used as filter for search
 11. Allow users to click on product code in top-ten-ranking graphs to view in product-viewer
 12. Can set online automatic loading and URL
@@ -42,12 +36,8 @@
 
 ### Back-End
 1. Full integration of ttk.Style
-2. AppWidgets should receive configs directly from settings (via ControllerApp) or some other better way
 2. Consider re-tooling build functions so that they return a widget rather than create one "in-place"
 3. Convert matplotlib to a proper date-series graph if x-axis-type is date range
-4. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes.
-5. Create generic pop-up class 
-6. Create parent class for all project widgets (note: should integrate above popup class) 
 8. Restructure settingsmanager process (and in effect, all related settings in other pages) so that there is a singular 
 source of "truth" of what settings exist, which can be modified by user, etc. Another issue, because ini lowercases everything, and because it is settingmanager's single source of information, all the titles appear as lower case. 
 
