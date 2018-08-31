@@ -6,7 +6,6 @@
 1. Allow Users to configure preset searches for multigraph
 1. Allow users to rearrange multigraphs
 1. Allow users to export to pdf
-3. In Product Viewer page, allow search by terms other than product-code
 
 ### Minor UX Features
 1. Allow user to highlight event dates on graph
