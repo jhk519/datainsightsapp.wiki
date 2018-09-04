@@ -23,10 +23,10 @@
 
 **Queries**
 1. Customer Scatterplot based on total orders in X vs Y time period
-1.Sales Event-Related Queries
-1.Customer Scatterplot based on total orders in X vs Y time period
-1.Get rate of return purchase based on item of first order
-1.Referral Data-Related Queries
+1. Sales Event-Related Queries
+1. Customer Scatterplot based on total orders in X vs Y time period
+1. Get rate of return purchase based on item of first order
+1. Referral Data-Related Queries
 
 **Known Bugs**
 
