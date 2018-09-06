@@ -2,8 +2,7 @@
 
 ### Databases, New and Changes
 
-### Major UX Implementations
-1. Allow Users to configure preset searches for multigraph
+### Major UX Implementation
 1. Allow users to rearrange multigraphs
 1. Allow users to export to pdf
 
@@ -18,11 +17,8 @@
 10. When exporting search results, include product code if used as filter for search
 11. Allow users to click on product code in top-ten-ranking graphs to view in product-viewer
 12. Can set online automatic loading and URL
-15. Allow users to "drag and drop" queries to the axis, AND/OR allow users to type query with auto-fill dropdown
-    similar to Excel's formula completion. 
 16. Allow users to force y-axis range from 0 (or a custom point)
 17. Add proper descriptions to settings 
-18. Allow user to rewrite graph's title
 
 ### Queries
 1. Sales Event-Related Queries
