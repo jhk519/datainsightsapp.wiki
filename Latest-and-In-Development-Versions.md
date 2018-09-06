@@ -14,9 +14,9 @@
 	 - Users will be able to send the current search result to multi-graph page *COMPLETE*
 3. In Product Viewer page, allow search by terms other than product-code *COMPLETE*
 5. When user opens calendar, move to month of current selection 
-18. Allow user to rewrite graph's title
+18. Allow user to rewrite graph's title *COMPLETE*
 1. Allow users to rearrange multigraphs
-1. Allow Users to configure preset searches for multigraph
+1. Allow Users to configure preset searches for multigraph *COMPLETE*
 
 **Minor UX Features**
 1. Allow user to clear all queries from an axis panels. *COMPLETE*
@@ -24,7 +24,6 @@
 **Queries**
 1. Customer Scatterplot based on total orders in X vs Y time period
 1. Sales Event-Related Queries
-1. Customer Scatterplot based on total orders in X vs Y time period
 1. Get rate of return purchase based on item of first order
 1. Referral Data-Related Queries
 
