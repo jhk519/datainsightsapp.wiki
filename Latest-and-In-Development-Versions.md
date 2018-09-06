@@ -13,7 +13,7 @@
 	 - These graphs will be sent to the "Multi-Graph Page" where they can rearrange the graphs, and export to png *COMPLETE*
 	 - Users will be able to send the current search result to multi-graph page *COMPLETE*
 3. In Product Viewer page, allow search by terms other than product-code *COMPLETE*
-5. When user opens calendar, move to month of current selection 
+5. When user opens calendar, move to month of current selection  *COMPLETE*
 18. Allow user to rewrite graph's title *COMPLETE*
 1. Allow users to rearrange multigraphs
 1. Allow Users to configure preset searches for multigraph *COMPLETE*
