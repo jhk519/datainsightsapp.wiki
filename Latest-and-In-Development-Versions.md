@@ -15,8 +15,14 @@
 3. In Product Viewer page, allow search by terms other than product-code *COMPLETE*
 5. When user opens calendar, move to month of current selection  *COMPLETE*
 18. Allow user to rewrite graph's title *COMPLETE*
-1. Allow users to rearrange multigraphs
 1. Allow Users to configure preset searches for multigraph *COMPLETE*
+1. Allow users to rearrange multigraphs
+1. Allow users to create new page, save, delete page
+2. Display details of preset without searching and graphing
+
+1. Allow user to choose type and style of graph for some queries
+2. Highlight holidays in calendars
+2 .Allow users to force y-axis range from 0 (or a custom point)
 
 **Minor UX Features**
 1. Allow user to clear all queries from an axis panels. *COMPLETE*
