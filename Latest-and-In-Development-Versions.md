@@ -16,9 +16,11 @@
 5. When user opens calendar, move to month of current selection  *COMPLETE*
 18. Allow user to rewrite graph's title *COMPLETE*
 1. Allow Users to configure preset searches for multigraph *COMPLETE*
+1. Allow users to create new page *COMPLETE* 
+2. Display details of preset without searching and graphing *COMPLETE*
 1. Allow users to rearrange multigraphs
-1. Allow users to create new page, save, delete page
-2. Display details of preset without searching and graphing
+1. Allow users to save preset page (and prevent auto saving when sending from analysispage)
+2. Allow users to delete preset page
 
 1. Allow user to choose type and style of graph for some queries
 2. Highlight holidays in calendars
