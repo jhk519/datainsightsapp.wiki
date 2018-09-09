@@ -18,8 +18,8 @@
 1. Allow Users to configure preset searches for multigraph *COMPLETE*
 1. Allow users to create new page *COMPLETE* 
 2. Display details of preset without searching and graphing *COMPLETE*
-1. Allow users to rearrange multigraphs
-1. Allow users to save preset page (and prevent auto saving when sending from analysispage)
+1. Allow users to rearrange multigraphs *COMPLETE*
+1. Allow users to save preset page (and prevent auto saving when sending from analysispage) *COMPLETE*
 2. Allow users to delete preset page
 
 1. Allow user to choose type and style of graph for some queries
