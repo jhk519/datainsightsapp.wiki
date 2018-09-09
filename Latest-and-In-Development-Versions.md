@@ -21,7 +21,6 @@
 1. Allow users to rearrange multigraphs *COMPLETE*
 1. Allow users to save preset page (and prevent auto saving when sending from analysispage) *COMPLETE*
 2. Allow users to delete preset page
-
 1. Allow user to choose type and style of graph for some queries
 2. Highlight holidays in calendars
 2 .Allow users to force y-axis range from 0 (or a custom point)
@@ -41,6 +40,7 @@
 1. Factor out controlpanel into either AnalysisPage, or Query Panel, with controlpanel widgets converted to classes. *COMPLETE*
 5. Create generic pop-up class *COMPLETE*
 6. Create parent class for all project widgets (note: should integrate above popup class) *COMPLETE*
+4. Factor out graph_slots and treeview modules from multigrapher
 
 -----------
 
