@@ -41,6 +41,7 @@
 5. Create generic pop-up class *COMPLETE*
 6. Create parent class for all project widgets (note: should integrate above popup class) *COMPLETE*
 4. Factor out graph_slots and treeview modules from multigrapher
+5. prevent MG treeview from clearing and refreshing, instead update directly in tree.
 
 -----------
 
