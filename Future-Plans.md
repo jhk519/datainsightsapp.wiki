@@ -9,6 +9,7 @@
 ### Minor UX Features
 1. Allow user to highlight event dates on graph
 1. Allow user to highlight weekends on graph
+2. prevent query from adding if not applicable
 1. Allow user to choose type and style of graph for some queries
 3. Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 4. Highlight holidays in calendars
