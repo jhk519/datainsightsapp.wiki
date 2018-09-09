@@ -21,6 +21,7 @@
 1. Allow users to rearrange multigraphs *COMPLETE*
 1. Allow users to save preset page (and prevent auto saving when sending from analysispage) *COMPLETE*
 2. Allow users to delete preset page
+4. Allow users to delete slot in page
 1. Allow user to choose type and style of graph for some queries
 2. Highlight holidays in calendars
 2 .Allow users to force y-axis range from 0 (or a custom point)
