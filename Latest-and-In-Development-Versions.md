@@ -20,8 +20,8 @@
 2. Display details of preset without searching and graphing *COMPLETE*
 1. Allow users to rearrange multigraphs *COMPLETE*
 1. Allow users to save preset page (and prevent auto saving when sending from analysispage) *COMPLETE*
-2. Allow users to delete preset page
-4. Allow users to delete slot in page
+2. Allow users to delete preset page *COMPLETE*
+4. Allow users to delete slot in page *COMPLETE*
 1. Allow user to choose type and style of graph for some queries
 2. Highlight holidays in calendars
 2 .Allow users to force y-axis range from 0 (or a custom point)
@@ -29,6 +29,8 @@
 **Minor UX Features**
 1. Allow user to clear all queries from an axis panels. *COMPLETE*
 2. Disable/Enable multigrapher controls depending on context of table selection.
+2. Allow user to toggle seeing details or last_path image
+3. Give indication that an image is an old image
 
 **Queries**
 1. Customer Scatterplot based on total orders in X vs Y time period
