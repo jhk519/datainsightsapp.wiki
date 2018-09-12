@@ -1,5 +1,5 @@
 ## Changelog
-**Version**: v0.2.10.7
+### **Version**: v0.2.10.7
 
 **Release Date**: 2018/07/22
 
