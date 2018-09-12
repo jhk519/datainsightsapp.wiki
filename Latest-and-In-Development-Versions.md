@@ -28,6 +28,7 @@
 
 **Minor UX Features**
 1. Allow user to clear all queries from an axis panels. *COMPLETE*
+2. Disable/Enable multigrapher controls depending on context of table selection.
 
 **Queries**
 1. Customer Scatterplot based on total orders in X vs Y time period
