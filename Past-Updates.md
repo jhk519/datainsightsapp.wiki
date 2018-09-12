@@ -1,4 +1,26 @@
 ## Changelog
+**Version**: v0.2.10.7
+**Release Date**: 2018/07/22
+
+#### Notes:
+
+**Databases, New and Changes**
+ - Customer DB
+
+**Major UX Implementations**
+ - Implement proper inputs for setting (date selector, folder selector) and validation for Settings page 
+ - Allow users to export an Excel of customers who purchased a product in Product Viewer.
+
+**Minor UX Features**
+ - If user changes default colors in settings, automatically change the colors in AnalysisPage
+ - For settings page, make it clear what "section" each setting belongs to
+ - Represent available queries in alphabetical order
+ - Minor adjustments to search layout
+
+**Known Bugs**
+
+**Back-End**
+ - Comprehensive coverage of debug logging
 
 ### **Release Version**: v0.2.10.0
 
