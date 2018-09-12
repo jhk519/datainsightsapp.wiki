@@ -22,7 +22,7 @@
 1. Allow users to save preset page (and prevent auto saving when sending from analysispage) *COMPLETE*
 2. Allow users to delete preset page *COMPLETE*
 4. Allow users to delete slot in page *COMPLETE*
-1. Allow user to choose type and style of graph for some queries
+1. Allow user to choose linestyle of graph 
 2. Highlight holidays in calendars
 2 .Allow users to force y-axis range from 0 (or a custom point)
 
