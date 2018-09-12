@@ -32,9 +32,6 @@
 per preset "page", with further options to rename, delete or rearrange slots and pages. 
 * In Product Viewer page, allow search by terms other than product-code 
 * When user opens calendar, move to month of current selection 
- 
-2. Highlight holidays in calendars
-2 .Allow users to force y-axis range from 0 (or a custom point)
 
 **Minor UX Features**
 * Allow user to rewrite graph's title
