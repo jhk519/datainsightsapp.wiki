@@ -13,6 +13,9 @@
 1. Allow user to choose type and style of graph for some queries
 3. Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 4. Highlight holidays in calendars
+2. Disable/Enable multigrapher controls depending on context of table selection.
+2. Allow user to toggle seeing details or last_path image
+3. Give indication that an image is an old image
 5. When user opens calendar, move to month of current selection 
 6. Merge both start and end calendars into single calendar 
 10. When exporting search results, include product code if used as filter for search
