@@ -35,6 +35,9 @@
 
 ### Back-End
 1. Full integration of ttk.Style
+4. Factor out graph_slots and treeview modules from multigrapher
+5. prevent MG treeview from clearing and refreshing, instead update directly in tree.
+5. Separate logic in graphframe.update_graph, and move to analysispage.
 2. Consider re-tooling build functions so that they return a widget rather than create one "in-place"
 3. Convert matplotlib to a proper date-series graph if x-axis-type is date range
 8. Restructure settingsmanager process (and in effect, all related settings in other pages) so that there is a singular 
