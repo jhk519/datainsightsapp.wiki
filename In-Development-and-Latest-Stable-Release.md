@@ -1,16 +1,29 @@
 ## *In-Development*
 **Version**: v0.3.1.0
-**Release Date**: 2018/09/12
 
 #### Notes:
 
 **Databases, New and Changes**
+* Allow for daily DB updates
 
 **Major UX Implementations**
 
 **Minor UX Features**
+* Highlight holidays in calendars
+* Highlight events in calendars
+* Allow user to highlight event dates on graph
+* Validate selected dates and raise error if invalid (e.g. End date < Start Date)
+* Allow user to toggle seeing details, or previous_image, when previewing.
+* Allow users to export to pdf
+* Can set online automatic loading and URL
+* Allow users to force y-axis range from 0 (or a custom point)
+* Add proper descriptions to settings 
 
 **Queries**
+* Sales Event-Related Queries
+* Customer Scatterplot based on total orders in X vs Y time period
+* Get rate of return purchase based on item of first order
+* Referral Data-Related Queries
 
 **Known Bugs**
 
