@@ -28,7 +28,7 @@
 **Known Bugs**
 
 **Back-End**
-
+* Factored out all default_engines into AppWidget
 -----------
 ## *Latest Release*
 **Version**: v0.3.0.0
