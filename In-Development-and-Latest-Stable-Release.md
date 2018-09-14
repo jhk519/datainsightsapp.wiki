@@ -17,7 +17,7 @@
 * Allow users to export to pdf
 * Can set online automatic loading and URL
 * Allow users to force y-axis range from 0 (or a custom point)
-* Add proper descriptions to settings 
+* Add proper descriptions to settings - *stable*
 
 **Queries**
 * Sales Event-Related Queries
