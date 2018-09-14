@@ -18,6 +18,7 @@
 * Can set online automatic loading and URL
 * Allow users to force y-axis range from 0 (or a custom point)
 * Add proper descriptions to settings - *stable*
+* Make multigrapher text preview more organised
 
 **Queries**
 * Sales Event-Related Queries
