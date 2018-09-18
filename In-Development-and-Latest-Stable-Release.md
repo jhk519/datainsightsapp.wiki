@@ -5,6 +5,7 @@
 
 **Databases, New and Changes**
 * Allow for daily DB updates
+* Allow for selective DB export by date
 
 **Major UX Implementations**
 
