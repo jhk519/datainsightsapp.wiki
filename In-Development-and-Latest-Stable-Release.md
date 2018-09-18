@@ -24,6 +24,7 @@
 * Sales Event-Related Queries
 * Customer Scatterplot based on total orders in X vs Y time period
 * Get rate of return purchase based on item of first order
+* Top 10 Categories based on X metric (order quantity, revenue, cancel percentage)
 * Referral Data-Related Queries
 
 **Known Bugs**
