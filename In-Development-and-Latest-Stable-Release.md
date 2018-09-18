@@ -21,18 +21,21 @@
 * Allow users to force y-axis range from 0 (or a custom point)
 * Add proper descriptions to settings - *stable*
 * Make multigrapher text preview more organised
+* Fix automatic request_pack titling, and move from graph_frame to anaylsis pack 
 
 **Queries**
 * Sales Event-Related Queries
 * Customer Scatterplot based on total orders in X vs Y time period
 * Get rate of return purchase based on item of first order
-* Top 10 Categories based on X metric (order quantity, revenue, cancel percentage)
+* Top 10 Categories based on Order quantity or net revenue *STABLE*
 * Referral Data-Related Queries
 
 **Known Bugs**
 
 **Back-End**
-* Factored out all default_engines into AppWidget
+* Factored out all default_engines into AppWidget *STABLE*
+* Move all graph frame function to its appwidget engine
+
 -----------
 ## *Latest Release*
 **Version**: v0.3.0.0
