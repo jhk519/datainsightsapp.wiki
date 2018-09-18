@@ -35,6 +35,8 @@
 **Back-End**
 * Factored out all default_engines into AppWidget *STABLE*
 * Move all graph frame function to its appwidget engine
+* For changes that do not directly alter data (line color, graph title, etc), allow for direct configuration
+  instead of re-graphing entirely
 
 -----------
 ## *Latest Release*
