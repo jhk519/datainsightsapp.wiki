@@ -37,6 +37,9 @@
 * Move all graph frame function to its appwidget engine
 * For changes that do not directly alter data (line color, graph title, etc), allow for direct configuration
   instead of re-graphing entirely
+* Factor out determine_prp_srp so that we will always have an srp+prp no matter what rather than prp and None
+* Graphframe loop over prp/srp universally
+* Loop over axis in building axispanels in querypanel
 
 -----------
 ## *Latest Release*
