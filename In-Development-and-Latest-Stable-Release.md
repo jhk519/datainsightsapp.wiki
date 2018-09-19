@@ -21,7 +21,7 @@
 * Add proper descriptions to settings - *stable*
 * Make multigrapher text preview more organised
 * Fix automatic request_pack titling, and move from graph_frame to anaylsis pack 
-* Allow user to send currently selection slot to analysispage for editing
+* Allow user to send currently selection slot to analysispage for editing, (i.e. apply slot to analysispage)
 
 **Queries**
 * Sales Event-Related Queries
