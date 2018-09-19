@@ -40,6 +40,7 @@
 * Factor out determine_prp_srp so that we will always have an srp+prp no matter what rather than prp and None
 * Graphframe loop over prp/srp universally
 * Loop over axis in building axispanels in querypanel
+* Combine request_pack to match slot_pack config, to eliminate need to translate between them
 
 -----------
 ## *Latest Release*
