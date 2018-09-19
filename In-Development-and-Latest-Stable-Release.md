@@ -10,6 +10,7 @@
 **Major UX Implementations**
 
 **Minor UX Features**
+* Allow date grouping aggregation by day,week,month
 * Highlight holidays in calendars
 * Highlight events in calendars
 * Allow user to highlight event dates on graph
