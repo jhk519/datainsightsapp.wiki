@@ -14,14 +14,13 @@
 * Highlight events in calendars
 * Allow user to highlight event dates on graph
 * Allow users to choose number of x-axis values for rankings (top 10, top 15, top N, etc)
-* Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 * Allow user to toggle seeing details, or previous_image, when previewing.
-* Allow users to export to pdf
 * Can set online automatic loading and URL
-* Allow users to force y-axis range from 0 (or a custom point)
+* Allow users to force y-axis range from 0 (or a custom point) *stable*
 * Add proper descriptions to settings - *stable*
 * Make multigrapher text preview more organised
 * Fix automatic request_pack titling, and move from graph_frame to anaylsis pack 
+* Allow user to send currently selection slot to analysispage for editing
 
 **Queries**
 * Sales Event-Related Queries
