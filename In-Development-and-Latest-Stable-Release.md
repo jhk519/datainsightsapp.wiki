@@ -14,7 +14,7 @@
 * Highlight holidays in calendars
 * Highlight events in calendars 
 * Allow user to highlight event dates on graph *stable*
-* Allow users to choose number of x-axis values for rankings (top 10, top 15, top N, etc)
+* Allow users to choose number of x-axis values for rankings (top 10, top 15, top N, etc) *stable*
 * Allow user to toggle seeing details, or previous_image, when previewing.
 * Can set online automatic loading and URL
 * Allow users to force y-axis range from 0 (or a custom point) *stable*
