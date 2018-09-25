@@ -6,6 +6,7 @@
 **Databases, New and Changes**
 * Allow for daily DB updates
 * Allow for selective DB export by date
+* "shopping_platform" added to OrderDB configuration
 
 **Major UX Implementations**
 
