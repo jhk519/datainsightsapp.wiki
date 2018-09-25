@@ -10,6 +10,7 @@
 **Major UX Implementations**
 
 **Minor UX Features**
+* Data points on graph know have data annotations on hover
 * Allow date grouping aggregation by day,week,month
 * Highlight holidays in calendars
 * Highlight events in calendars 
