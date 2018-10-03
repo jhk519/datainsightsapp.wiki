@@ -24,7 +24,6 @@
 * Added mouse-over descriptions to settings
 
 **Queries**
-* Sales Event-Related Queries
 * Customer Scatterplot based on total orders in X vs Y time period
 * Get rate of return purchase based on item of first order
 
