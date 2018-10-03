@@ -4,14 +4,18 @@
 #### Notes:
 
 **Databases, New and Changes**
-* Allow for daily DB updates
-* Allow for selective DB export by date
-* "shopping_platform" added to OrderDB configuration
+* "pc_or_mobile_platform" and Product DB columns added into Order Generation
 
 **Major UX Implementations**
+* Complete re-make of QueryPanel to accommodate for much more flexible and open data retrieval. New features include:
+    - Data can now be aggregated by Day, Month, Year, or Entire Date Range and represented as Average or Sum
+    - Daily Data can be represented as Sum, Average or Percentages
+    - Metric Data can now have options such as "Net Revenue" or  "Original Revenue"  
+    - Source data can now be filtered with options such as "Category" or "Platform"
+    - Data can be broken down into groupings such as "Top N Products" or "Device"
 
 **Minor UX Features**
-* Data points on graph know have data annotations on hover
+* Data points on graph now have data annotations on hover showing line_title, value and date. 
 * Allow date grouping aggregation by day,week,month
 * Highlight holidays in calendars
 * Highlight events in calendars 
