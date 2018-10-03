@@ -13,6 +13,7 @@
     - Metric Data can now have options such as "Net Revenue" or  "Original Revenue"  
     - Source data can now be filtered with options such as "Category" or "Platform"
     - Data can be broken down into groupings such as "Top N Products" or "Device"
+    - The number of groupings for certain breakdowns can be changed (up to 10)
 
 **Minor UX Features**
 * Data points on graph now have data annotations on hover showing line_title, value and date. 
@@ -20,8 +21,6 @@
 * Users can toggle whether or not they wish to show event highlights on graphs
 * Setting added for automatic opening of Excels when exporting data to Excel.
 
-* Allow users to choose number of x-axis values for rankings (top 10, top 15, top N, etc) *stable*
-* Allow user to toggle seeing details, or previous_image, when previewing.
 * Can set online automatic loading and URL
 * Allow users to force y-axis range from 0 (or a custom point) *stable*
 * Add proper descriptions to settings - *stable*
