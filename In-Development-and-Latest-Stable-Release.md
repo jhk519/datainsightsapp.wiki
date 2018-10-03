@@ -17,6 +17,7 @@
 **Minor UX Features**
 * Data points on graph now have data annotations on hover showing line_title, value and date. 
 * Allow adding, editing and deleting of events
+* Users can toggle whether or not they wish to show event highlights on graphs
 * Setting added for automatic opening of Excels when exporting data to Excel.
 
 * Allow users to choose number of x-axis values for rankings (top 10, top 15, top N, etc) *stable*
