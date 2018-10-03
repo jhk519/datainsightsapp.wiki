@@ -20,15 +20,13 @@
 * Allow adding, editing and deleting of events
 * Users can toggle whether or not they wish to show event highlights on graphs
 * Setting added for automatic opening of Excels when exporting data to Excel.
-* Allow users to force y-axis range from 0 (or a custom point) *stable*
+* Allow users to force y-axis range from 0 (or a custom point)
 * Added mouse-over descriptions to settings
 
 **Queries**
 * Sales Event-Related Queries
 * Customer Scatterplot based on total orders in X vs Y time period
 * Get rate of return purchase based on item of first order
-* Top 10 Categories based on Order quantity or net revenue *STABLE*
-* Referral Data-Related Queries
 
 **Known Bugs**
 
