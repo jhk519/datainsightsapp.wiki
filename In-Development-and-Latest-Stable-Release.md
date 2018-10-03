@@ -8,7 +8,7 @@
 
 **Major UX Implementations**
 * Complete re-make of QueryPanel to accommodate for much more flexible and open data retrieval. New features include:
-    - Data can now be aggregated by Day, Month, Year, or Entire Date Range and represented as Average or Sum
+    - Data can now be aggregated into chunks of up to 365 days and represented as Average or Sum
     - Daily Data can be represented as Sum, Average or Percentages
     - Metric Data can now have options such as "Net Revenue" or  "Original Revenue"  
     - Source data can now be filtered with options such as "Category" or "Platform"
