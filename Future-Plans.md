@@ -9,16 +9,12 @@
 
 * Highlight holidays in calendars
 * Highlight events in calendars
-* Allow user to highlight event dates on graph
 * Validate selected dates and raise error if invalid (e.g. End date < Start Date)
 * Allow user to toggle seeing details, or previous_image, when previewing.
 * Allow users to export to pdf
 * Can set online automatic loading and URL
-* Allow users to force y-axis range from 0 (or a custom point)
-* Add proper descriptions to settings 
 * Disable/Enable multigrapher controls depending on context of table selection (e.g. disable delete page if slot selected)
 * Give indication that an image is an old image
-* When exporting search results, include product code if used as filter for search
 * Allow users to click on product code in top-ten-ranking graphs to view in product-viewer
 
 
