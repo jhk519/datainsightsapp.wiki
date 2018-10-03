@@ -16,8 +16,9 @@
 
 **Minor UX Features**
 * Data points on graph now have data annotations on hover showing line_title, value and date. 
-* Allow date grouping aggregation by day,week,month
-* Allow user to highlight event dates on graph
+* Allow adding, editing and deleting of events
+* Setting added for automatic opening of Excels when exporting data to Excel.
+
 * Allow users to choose number of x-axis values for rankings (top 10, top 15, top N, etc) *stable*
 * Allow user to toggle seeing details, or previous_image, when previewing.
 * Can set online automatic loading and URL
