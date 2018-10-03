@@ -20,13 +20,8 @@
 * Allow adding, editing and deleting of events
 * Users can toggle whether or not they wish to show event highlights on graphs
 * Setting added for automatic opening of Excels when exporting data to Excel.
-
-* Can set online automatic loading and URL
 * Allow users to force y-axis range from 0 (or a custom point) *stable*
-* Add proper descriptions to settings - *stable*
-* Make multigrapher text preview more organised
-* Fix automatic request_pack titling, and move from graph_frame to anaylsis pack 
-* Allow user to send currently selection slot to analysispage for editing, (i.e. apply slot to analysispage)
+* Added mouse-over descriptions to settings
 
 **Queries**
 * Sales Event-Related Queries
@@ -38,14 +33,7 @@
 **Known Bugs**
 
 **Back-End**
-* Factored out all default_engines into AppWidget *STABLE*
-* Move all graph frame function to its appwidget engine
-* For changes that do not directly alter data (line color, graph title, etc), allow for direct configuration
-  instead of re-graphing entirely
-* Factor out determine_prp_srp so that we will always have an srp+prp no matter what rather than prp and None
-* Graphframe loop over prp/srp universally
-* Loop over axis in building axispanels in querypanel
-* Combine request_pack to match slot_pack config, to eliminate need to translate between them
+* Too many changes to list here.
 
 -----------
 ## *Latest Release*
