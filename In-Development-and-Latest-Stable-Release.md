@@ -6,7 +6,8 @@
 **Databases, New and Changes**
 * ODB now has a rudimentary order_count column. 
 * Re-implement Sellmate stock data for products *IN PROGRESS*
-* Renew Product Database using code master_file
+* Renew Product Database using code master_file *IN PROGRESS*
+* Cafe24 API for automatic DB updates *IN PROGRESS*
 
 **Major UX Implementations**
 * Implement basic "alert" page for unusual or concerning data *IN PROGRESS*
