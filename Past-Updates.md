@@ -1,5 +1,37 @@
 ## Changelog
 
+### **Version**: v0.4.0.0
+
+#### Notes:
+
+**Databases, New and Changes**
+* "pc_or_mobile_platform" and Product DB columns added into Order Generation
+
+**Major UX Implementations**
+* Complete re-make of QueryPanel to accommodate for much more flexible and open data retrieval. New features include:
+    - Data can now be aggregated into chunks of up to 365 days and represented as Average or Sum
+    - Daily Data can be represented as Sum, Average or Percentages
+    - Metric Data can now have options such as "Net Revenue" or  "Original Revenue"  
+    - Source data can now be filtered with options such as "Category" or "Platform"
+    - Data can be broken down into groupings such as "Top N Products" or "Device"
+    - The number of groupings for certain breakdowns can be changed (up to 10)
+
+**Minor UX Features**
+* Data points on graph now have data annotations on hover showing line_title, value and date. 
+* Allow adding, editing and deleting of events
+* Users can toggle whether or not they wish to show event highlights on graphs
+* Setting added for automatic opening of Excels when exporting data to Excel.
+* Allow users to force y-axis range from 0 (or a custom point)
+* Added mouse-over descriptions to settings
+
+**Queries**
+* Overhaul of AnalysisPage means all previous queries are now "gone", replaced with a new system.
+
+**Known Bugs**
+
+**Back-End**
+* Too many changes to list here.
+
 ### **Version**: v0.3.0.0
 **Release Date**: 2018/09/12
 
