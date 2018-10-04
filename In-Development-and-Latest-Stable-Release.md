@@ -8,6 +8,7 @@
 * Re-implement Sellmate stock data for products *IN PROGRESS*
 * Renew Product Database using code master_file *IN PROGRESS*
 * Cafe24 API for automatic DB updates *IN PROGRESS*
+* Implement more robust customer "id" algorithm
 
 **Major UX Implementations**
 * Implement basic "alert" page for unusual or concerning data *IN PROGRESS*
