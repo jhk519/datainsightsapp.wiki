@@ -9,7 +9,7 @@
 
 **Major UX Implementations**
 * Implement basic "alert" page for unusual or concerning data *IN PROGRESS*
-* Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name
+* Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name *IN PROGRESS*
 
 **Minor UX Features**
 * Improved titling system for graphs and tables
