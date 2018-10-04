@@ -23,8 +23,8 @@
 
 **Queries**
 * Count of Cancels by Item Query Added
-* Allow breakdowns via COLOR option
-* Allow breakdowns via SKU
+* Allow breakdowns via COLOR option *IN PROGRESS*
+* Allow breakdowns via SKU *IN PROGRESS*
 * Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list *IN-PROGRESS*
 
 **Known Bugs**
