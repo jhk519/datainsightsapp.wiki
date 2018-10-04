@@ -6,6 +6,7 @@
 **Databases, New and Changes**
 * ODB now has a rudimentary order_count column. 
 * Re-implement Sellmate stock data for products *IN PROGRESS*
+* Renew Product Database using code master_file
 
 **Major UX Implementations**
 * Implement basic "alert" page for unusual or concerning data *IN PROGRESS*
@@ -16,7 +17,7 @@
 * Users can now enter an endless number of product codes and categories as data_filters when applicable.
 * Implement quick-setting of event dates in Query Date Data Filters *IN PROGRESS*
 * Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list *IN-PROGRESS*
-* Allow user to open Cafe24 "search page" via P-Code
+* Allow user to open Cafe24 "search page" via P-Code *IN-PROGRESS*
 
 **Queries**
 * Count of Cancels by Item Query Added
