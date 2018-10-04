@@ -16,6 +16,7 @@
 * Count of Cancels by Item Query Added
 
 **Known Bugs**
+* Korean text in graph legend and graph annotations will no longer display as glitched "boxes"
 
 **Back-End**
 
