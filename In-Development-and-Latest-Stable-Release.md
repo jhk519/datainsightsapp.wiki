@@ -8,6 +8,7 @@
 * Re-implement Sellmate stock data for products *IN PROGRESS*
 
 **Major UX Implementations**
+* Implement basic "alert" page for unusual or concerning data
 
 **Minor UX Features**
 * Improved titling system for graphs and tables
