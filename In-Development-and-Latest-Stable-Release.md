@@ -17,7 +17,7 @@
 * Improved titling system for graphs and tables
 * Users can now enter an endless number of product codes and categories as data_filters when applicable.
 * Implement quick-setting of event dates in Query Date Data Filters *IN PROGRESS*
-
+* Allow Export of Multigraph update results in table form
 * Allow user to open Cafe24 "search page" via P-Code *IN-PROGRESS*
 
 **Queries**
