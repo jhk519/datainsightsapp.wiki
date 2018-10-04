@@ -16,11 +16,14 @@
 * Improved titling system for graphs and tables
 * Users can now enter an endless number of product codes and categories as data_filters when applicable.
 * Implement quick-setting of event dates in Query Date Data Filters *IN PROGRESS*
-* Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list *IN-PROGRESS*
+
 * Allow user to open Cafe24 "search page" via P-Code *IN-PROGRESS*
 
 **Queries**
 * Count of Cancels by Item Query Added
+* Allow breakdowns via COLOR option
+* Allow breakdowns via SKU
+* Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list *IN-PROGRESS*
 
 **Known Bugs**
 * Korean text in graph legend and graph annotations will no longer display as glitched "boxes"
