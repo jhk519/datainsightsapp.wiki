@@ -5,7 +5,7 @@
 
 **Databases, New and Changes**
 * ODB now has a rudimentary order_count column. 
-* Re-implement Sellmate stock data for products
+* Re-implement Sellmate stock data for products *IN PROGRESS*
 
 **Major UX Implementations**
 
