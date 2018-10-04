@@ -29,6 +29,7 @@
 
 **Known Bugs**
 * Korean text in graph legend and graph annotations will no longer display as glitched "boxes"
+* Events do not display properly if results are aggregated
 
 **Back-End**
 
