@@ -38,7 +38,7 @@
 -----------
 ## *Latest Release*
 **Version**: v0.4.0.0
-**Date**: Oct 3 2018
+**Date**: 2018/10/03
 
 #### Notes:
 
