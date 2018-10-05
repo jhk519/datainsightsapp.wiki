@@ -1,7 +1,7 @@
 ## Changelog
 
 ### **Version**: v0.4.0.0
-
+**Release Date**: 2018/10/03
 #### Notes:
 
 **Databases, New and Changes**
