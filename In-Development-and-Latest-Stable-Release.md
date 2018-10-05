@@ -21,6 +21,7 @@
 * Allow Export of Multigraph update results in table form
 * Allow user to open Cafe24 "search page" via ProductViewer entry box. 
 * Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order). *IN PROGRESS*
+* Limit of N Breakdown option has been increased to 20.
 
 **Queries**
 * Count of Cancels by Item Query Added
