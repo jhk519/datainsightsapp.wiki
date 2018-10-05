@@ -32,7 +32,9 @@
 
 **Known Bugs**
 * Korean text in graph legend and graph annotations will no longer display as glitched "boxes"
-* Events do not display properly if results are aggregated
+* Vertical scrollbar is no longer invisible in AnalysisPage Datatable
+* Results in Datatable are now aligned to the right for better readability 
+* Events do not display properly if results are aggregated *IN PROGRESS*
 
 **Back-End**
 -----------
