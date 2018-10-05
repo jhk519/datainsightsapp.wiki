@@ -4,7 +4,7 @@
 #### Notes:
 
 **Databases, New and Changes**
-* ODB now has a rudimentary order_count column. 
+* ODB now has an order_count column (cancelled orders are ignored)
 * Re-implement Sellmate stock data for products *IN PROGRESS*
 * Renew Product Database using code master_file 
 * Cafe24 API for automatic DB updates *IN PROGRESS*
@@ -25,7 +25,7 @@
 
 **Queries**
 * Count of Cancels by Item Query Added
-* For Count of Orders breakdown "Customer's Nth Order", N Breakdowns is now applied.
+* For Count of Orders breakdown "Customer's Nth Order", N Breakdowns is now applied
 * Allow breakdowns via COLOR option *IN PROGRESS*
 * Allow breakdowns via SKU *IN PROGRESS*
 * Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list *IN-PROGRESS*
@@ -35,8 +35,6 @@
 * Events do not display properly if results are aggregated
 
 **Back-End**
-
-
 -----------
 ## *Latest Release*
 **Version**: v0.4.0.0
