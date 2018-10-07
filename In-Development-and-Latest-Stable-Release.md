@@ -37,6 +37,7 @@
 * Events do not display properly if results are aggregated *IN PROGRESS*
 
 **Back-End**
+* Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. * IN PROGRESS *
 -----------
 ## *Latest Release*
 **Version**: v0.4.0.0
