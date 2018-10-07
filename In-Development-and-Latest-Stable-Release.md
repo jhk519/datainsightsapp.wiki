@@ -28,7 +28,7 @@
 * For Count of Orders breakdown "Customer's Nth Order", N Breakdowns is now applied
 * Allow breakdowns via COLOR option *IN PROGRESS*
 * Allow breakdowns via SKU *IN PROGRESS*
-* Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list *IN-PROGRESS*
+* Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list 
 
 **Known Bugs**
 * Korean text in graph legend and graph annotations will no longer display as glitched "boxes"
