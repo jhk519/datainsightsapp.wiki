@@ -38,6 +38,8 @@
 * Vertical scrollbar is no longer invisible in AnalysisPage Datatable
 * Results in Datatable are now aligned to the right for better readability 
 * Events do not display properly if results are aggregated *IN PROGRESS*
+* Move engines from AppWidget module to their respective widget modules *IN PROGRESS*
+* Refactor AppWidget.create_popup to no longer set self.popup directly
 
 **Back-End**
 * Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. * IN PROGRESS *
