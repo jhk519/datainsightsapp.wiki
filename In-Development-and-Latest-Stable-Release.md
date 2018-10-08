@@ -24,6 +24,7 @@
 * Limit of N Breakdown option has been increased to 20.
 * Move setdatesonload setting to querypanel *IN PROGRESS*
 * Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates" *IN PROGRESS*
+* Rewrite settings descriptions * IN PROGRESS*
 
 **Queries**
 * Count of Cancels by Item Query Added
