@@ -9,7 +9,6 @@
 
 **Major UX Implementations**
 
-
 **Minor UX Features**
 * Improved titling system for graphs and tables
 * Users can now enter an endless number of product codes and categories as data_filters when applicable.
@@ -17,6 +16,7 @@
 * Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order).
 * Limit of N Breakdown option has been increased to 20.
 * Rewrite settings descriptions
+* Delete buttons added for Events and Ignore Phone Numbers lists in Settingsmanager
 
 **Queries**
 * Count of Cancels by Item Query Added
