@@ -22,7 +22,6 @@
 * Allow user to open Cafe24 "search page" via ProductViewer entry box. 
 * Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order). *IN PROGRESS*
 * Limit of N Breakdown option has been increased to 20.
-* Move setdatesonload setting to querypanel *IN PROGRESS*
 * Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates" *IN PROGRESS*
 * Rewrite settings descriptions * IN PROGRESS*
 
@@ -43,7 +42,9 @@
 * Refactor AppWidget.create_popup to no longer set self.popup directly *IN PROGRESS*
 
 **Back-End**
-* Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. * IN PROGRESS * Rewrite all widget internal config keys back to underscored style *IN PROGRESS*
+* Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. 
+* Rewrite all widget internal config keys back to underscored style *IN PROGRESS*
+* Move setdatesonload setting to querypanel
 -----------
 ## *Latest Release*
 **Version**: v0.4.0.0
