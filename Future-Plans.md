@@ -10,6 +10,7 @@
 * Implement more robust customer "id" algorithm
 
 ### Analysis Page/Graph/Data Table
+* Allow user to have an "ongoing" Excel to add data and graphs to before exporting all together.
 
 ### Query Panel/Queries
 * Implement quick-setting of event dates in Query Date Data Filters 
@@ -34,4 +35,4 @@
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
 
 ### Misc.
-1. Improved Manual on Wiki
+* Improved Manual on Wiki
