@@ -29,6 +29,7 @@
 * Allow breakdowns via COLOR option *IN PROGRESS*
 * Allow breakdowns via SKU *IN PROGRESS*
 * Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list 
+* For aggregation-type, add options for "MIN", and "MAX" *IN PROGRESS*
 
 **Known Bugs**
 * Korean text in graph legend and graph annotations will no longer display as glitched "boxes"
