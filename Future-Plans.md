@@ -1,41 +1,37 @@
 # List of changes planned by category (in no particular order)
 
-### Databases, New and Changes
-* Allow for daily DB updates
+### General
+* Implement basic "alert" page for unusual or concerning data
+* Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name
 
-### Major Features
+### Databases
+* Re-implement Sellmate stock data for products
+* Cafe24 API for automatic DB updates 
+* Implement more robust customer "id" algorithm
 
-### Minor Features
+### Analysis Page/Graph/Data Table
 
-* Highlight holidays in calendars
-* Highlight events in calendars
-* Validate selected dates and raise error if invalid (e.g. End date < Start Date)
-* Allow user to toggle seeing details, or previous_image, when previewing.
-* Allow users to export to pdf
-* Can set online automatic loading and URL
-* Disable/Enable multigrapher controls depending on context of table selection (e.g. disable delete page if slot selected)
-* Give indication that an image is an old image
-* Allow users to click on product code in top-ten-ranking graphs to view in product-viewer
+### Query Panel/Queries
+* Implement quick-setting of event dates in Query Date Data Filters 
+* Allow breakdowns via COLOR option 
+* Allow breakdowns via SKU 
+* For aggregation-type, add options for "MIN", and "MAX" 
 
+### Product Viewer
 
-### Queries
-* Sales Event-Related Queries
-* Customer Scatterplot based on total orders in X vs Y time period
-* Get rate of return purchase based on item of first order
-* Referral Data-Related Queries
+### Settingsmanager
+* Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates"
 
-### Known Bugs
-* None
+### Multigrapher
+* Allow Export of Multigraph update results in table form 
+
+### Bug Fixes
+* Events do not display properly if results are aggregated 
+* Move engines from AppWidget module to their respective widget modules
+* Refactor AppWidget.create_popup to no longer set self.popup directly 
 
 ### Back-End
-* Full integration of ttk.Style
-* Factor out graph_slots and treeview modules from multigrapher
-* prevent MG treeview from clearing and refreshing, instead update directly in tree.
-* Separate logic in graphframe.update_graph, and move to analysispage.
-* Consider re-tooling build functions so that they return a widget rather than create one "in-place"
-* Convert matplotlib to a proper date-series graph if x-axis-type is date range
-* Restructure settingsmanager process (and in effect, all related settings in other pages) so that there is a singular 
-source of "truth" of what settings exist, which can be modified by user, etc. Another issue, because ini lowercases everything, and because it is settingmanager's single source of information, all the titles appear as lower case. 
+* Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
 
 ### Misc.
 1. Improved Manual on Wiki
