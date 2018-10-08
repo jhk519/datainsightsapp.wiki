@@ -46,6 +46,7 @@
 * Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. 
 * Rewrite all widget internal config keys back to underscored style *IN PROGRESS*
 * Move setdatesonload setting to querypanel
+* Now that "stringified" settings are no longer necc., convert events_list, colors_list, etc back to normal Python objects rather than ridiculous strings * IN PROGRESS *
 -----------
 ## *Latest Release*
 **Version**: v0.4.0.0
