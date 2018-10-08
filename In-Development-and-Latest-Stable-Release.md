@@ -22,7 +22,7 @@
 * Allow user to open Cafe24 "search page" via ProductViewer entry box. 
 * Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order). *IN PROGRESS*
 * Limit of N Breakdown option has been increased to 20.
-* Move setdatesonload setting to querypanel
+* Move setdatesonload setting to querypanel *IN PROGRESS*
 
 **Queries**
 * Count of Cancels by Item Query Added
