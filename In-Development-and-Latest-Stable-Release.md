@@ -20,7 +20,7 @@
 * Implement quick-setting of event dates in Query Date Data Filters *IN PROGRESS*
 * Allow Export of Multigraph update results in table form
 * Allow user to open Cafe24 "search page" via ProductViewer entry box. 
-* Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order). *IN PROGRESS*
+* Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order).
 * Limit of N Breakdown option has been increased to 20.
 * Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates" *IN PROGRESS*
 * Rewrite settings descriptions
