@@ -1,6 +1,6 @@
 ## *In-Development*
 **Version**: v0.4.1.0
-
+**Date**: 2018/10/08
 #### Notes:
 
 **Databases, New and Changes**
@@ -36,35 +36,37 @@
 
 -----------
 ## *Latest Release*
-**Version**: v0.4.0.0
-**Date**: 2018/10/03
-
+**Version**: v0.4.1.0
+**Date**: 2018/10/08
 #### Notes:
 
 **Databases, New and Changes**
-* "pc_or_mobile_platform" and Product DB columns added into Order Generation
+* ODB now has an order_count column (cancelled orders are ignored)
+* Renew Product Database using code master_file 
 
 **Major UX Implementations**
-* Complete re-make of QueryPanel to accommodate for much more flexible and open data retrieval. New features include:
-    - Data can now be aggregated into chunks of up to 365 days and represented as Average or Sum
-    - Daily Data can be represented as Sum, Average or Percentages
-    - Metric Data can now have options such as "Net Revenue" or  "Original Revenue"  
-    - Source data can now be filtered with options such as "Category" or "Platform"
-    - Data can be broken down into groupings such as "Top N Products" or "Device"
-    - The number of groupings for certain breakdowns can be changed (up to 10)
 
 **Minor UX Features**
-* Data points on graph now have data annotations on hover showing line_title, value and date. 
-* Allow adding, editing and deleting of events
-* Users can toggle whether or not they wish to show event highlights on graphs
-* Setting added for automatic opening of Excels when exporting data to Excel.
-* Allow users to force y-axis range from 0 (or a custom point)
-* Added mouse-over descriptions to settings
+* Improved titling system for graphs and tables
+* Users can now enter an endless number of product codes and categories as data_filters when applicable.
+* Allow user to open Cafe24 "search page" via ProductViewer entry box. 
+* Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order).
+* Limit of N Breakdown option has been increased to 20.
+* Rewrite settings descriptions
+* Delete buttons added for Events and Ignore Phone Numbers lists in Settingsmanager
 
 **Queries**
-* Overhaul of AnalysisPage means all previous queries are now "gone", replaced with a new system.
+* Count of Cancels by Item Query Added
+* For Count of Orders breakdown "Customer's Nth Order", N Breakdowns is now applied
+* Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list 
 
-**Known Bugs**
+**Bug Fixes**
+* Korean text in graph legend, graph annotations and event labels will no longer display as glitched "boxes"
+* Vertical scrollbar is no longer invisible in AnalysisPage Datatable
+* Results in Datatable are now aligned to the right for better readability 
+* Consider refactoring of "events viewer" in settingsmanager to a separate class.
 
 **Back-End**
-* Too many changes to list here.
+* Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. 
+* Rewrite all widget internal config keys back to underscored style
+* Move setdatesonload setting to querypanel
