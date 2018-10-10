@@ -30,7 +30,7 @@
 
 ### Back-End
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
-* Refactoring and simplification of DBManager back-end *COMPLETE*
+* Refactoring and simplification of DBManager back-end, "exceltodataframe" module deprecated *COMPLETE*
 
 ### Misc.
 
