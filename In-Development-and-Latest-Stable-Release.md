@@ -8,6 +8,8 @@
 
 ### Databases
 * Cafe24 API for automatic DB updates 
+* Eliminated "regen all" and "update all" functions, as well as "customer DB" and "referral DB"  *Complete*
+* Changed "Append" function to more useful "Add Rows" and "Update Columns" *Complete*
 
 ### Analysis Page/Graph/Data Table
 
@@ -28,7 +30,7 @@
 
 ### Back-End
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
-* Refactoring and simplification of DBManager back-end
+* Refactoring and simplification of DBManager back-end *COMPLETE*
 
 ### Misc.
 
