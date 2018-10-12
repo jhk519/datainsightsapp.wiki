@@ -18,7 +18,8 @@
 * Implement quick-setting of event dates in Query Date Data Filters 
 * For aggregation-type, add options for "MIN", and "MAX" 
 * Allow data-filter of phone numbers *Complete*
-* Include "count_of_orders" breakdown in Revenue By Order metric
+* Include "count_of_orders" breakdown in Revenue By Order metric *Complete*
+* Include "count_of_orders" breakdown in Order Size metric
 
 ### Product Viewer
 
