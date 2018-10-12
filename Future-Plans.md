@@ -35,6 +35,7 @@
 ### Back-End
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
 * Implement generators wherever possible to reduce load on memory
+* Implementation of ttk widgets and ttk.Style 
 
 ### Misc.
 * Improved Manual on Wiki
