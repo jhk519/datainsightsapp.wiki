@@ -10,6 +10,7 @@
 * Cafe24 API for automatic DB updates 
 * Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"  *Complete*
 * Added "Add Rows" and "Update Columns" functions *Complete*
+* Allow for date-range export of Databases
 
 ### Analysis Page/Graph/Data Table
 
