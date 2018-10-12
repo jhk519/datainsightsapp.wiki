@@ -19,7 +19,7 @@
 * For aggregation-type, add options for "MIN", and "MAX" 
 * Allow data-filter of phone numbers *Complete*
 * Include "count_of_orders" breakdown in Revenue By Order metric *Complete*
-* Include "count_of_orders" breakdown in Order Size metric
+* Include "count_of_orders" breakdown in Order Size metric *Complete*
 
 ### Product Viewer
 
