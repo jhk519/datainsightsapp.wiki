@@ -28,12 +28,11 @@
 * Allow Export of Multigraph update results in table form 
 
 ### Bug Fixes
-* Move engines from AppWidget module to their respective widget modules
-* Refactor AppWidget.create_popup to no longer set self.popup directly 
 
 ### Back-End
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
 * Refactoring and simplification of DBManager back-end, "exceltodataframe" module deprecated *COMPLETE*
+* Move engines from AppWidget module to their respective widget modules *COMPLETE*
 
 ### Misc.
 
