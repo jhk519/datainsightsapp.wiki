@@ -17,6 +17,7 @@
 ### Query Panel/Queries
 * Implement quick-setting of event dates in Query Date Data Filters 
 * For aggregation-type, add options for "MIN", and "MAX" 
+* Allow data-filter of phone numbers
 
 ### Product Viewer
 
