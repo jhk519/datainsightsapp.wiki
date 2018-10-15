@@ -9,8 +9,8 @@
 ### Databases
 * Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"  *Complete*
 * Added "Add Rows" and "Update Columns" functions *Complete*
-* Small UI adjustments 
-* Allow for date-range export of Databases
+* Small UI adjustments *Complete*
+* Allow for date-range export of Databases *Complete*
 
 ### Cafe24 Manager
 * New module added called Cafe24 Manager, allowing users to directly interact with Cafe24 API and use data to update
