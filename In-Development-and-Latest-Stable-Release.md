@@ -3,8 +3,10 @@
 
 **Date**: In-Progress
 #### Notes:
+
 ### General
 
+### Server
 
 ### Databases
 * Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"
