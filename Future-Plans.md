@@ -4,9 +4,12 @@
 * Implement basic "alert" page for unusual or concerning data
 * Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name
 
+### Server
+* Automate Order data updates within server
+
 ### Databases
 * Re-implement Sellmate stock data for products
-* Cafe24 API for automatic DB updates 
+* Allow for "database" update from server directly 
 * Implement more robust customer "id" algorithm
 * Allow for date-range export of Databases
 
