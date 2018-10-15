@@ -4,41 +4,37 @@
 **Date**: In-Progress
 #### Notes:
 ### General
-* Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name
+
 
 ### Databases
-* Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"  *Complete*
-* Added "Add Rows" and "Update Columns" functions *Complete*
-* Small UI adjustments *Complete*
-* Allow for date-range export of Databases *Complete*
-* Allow for JSON (pickled) and Pickle (as dataframe) exports *Complete*
+* Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"
+* Added "Add Rows" and "Update Columns" functions
+* Small UI adjustments
+* Allow for date-range export of Databases
+* Allow for JSON (pickled) and Pickle (as dataframe) exports
 
 ### Cafe24 Manager
 * New module added called Cafe24 Manager, allowing users to directly interact with Cafe24 API and use data to update
-databases *Complete*
+databases 
 
 ### Analysis Page/Graph/Data Table
 
 ### Query Panel/Queries
-* Implement quick-setting of event dates in Query Date Data Filters 
-* For aggregation-type, add options for "MIN", and "MAX" 
-* Allow data-filter of phone numbers *Complete*
-* Include "count_of_orders" breakdown in Revenue By Order metric *Complete*
-* Include "count_of_orders" breakdown in Order Size metric *Complete*
+* Allow data-filter of phone numbers
+* Include "count_of_orders" breakdown in Revenue By Order metric
+* Include "count_of_orders" breakdown in Order Size metric
 
 ### Product Viewer
 
 ### Settingsmanager
 
 ### Multigrapher
-* Allow Export of Multigraph update results in table form 
 
 ### Bug Fixes
 
-### Back-End
-* Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
-* Refactoring and simplification of DBManager back-end, "exceltodataframe" module deprecated *COMPLETE*
-* Move engines from AppWidget module to their respective widget modules *COMPLETE*
+### Back-End 
+* Refactoring and simplification of DBManager back-end, "exceltodataframe" module deprecated
+* Move engines from AppWidget module to their respective widget modules
 
 ### Misc.
 
