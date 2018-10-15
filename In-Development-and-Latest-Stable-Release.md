@@ -5,8 +5,10 @@
 #### Notes:
 
 ### General
+* None
 
 ### Server
+* A beta version of a Jandi bot has been added 
 
 ### Databases
 * Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"
@@ -20,6 +22,7 @@
 databases 
 
 ### Analysis Page/Graph/Data Table
+* None
 
 ### Query Panel/Queries
 * Allow data-filter of phone numbers
@@ -27,12 +30,16 @@ databases
 * Include "count_of_orders" breakdown in Order Size metric
 
 ### Product Viewer
+* None
 
 ### Settingsmanager
+* None
 
 ### Multigrapher
+* None
 
 ### Bug Fixes
+* Too many to list
 
 ### Back-End 
 * Refactoring and simplification of DBManager back-end, "exceltodataframe" module deprecated
@@ -42,37 +49,51 @@ databases
 
 -----------
 ## *Latest Release*
-**Version**: v0.4.1.0
-**Date**: 2018/10/08
+**Version**: v0.4.2.0
+**Date**: 2018/10/15
+
+**Date**: In-Progress
 #### Notes:
 
-**Databases, New and Changes**
-* ODB now has an order_count column (cancelled orders are ignored)
-* Renew Product Database using code master_file 
+### General
+* None
 
-**Major UX Implementations**
+### Server
+* A beta version of a Jandi bot has been added 
 
-**Minor UX Features**
-* Improved titling system for graphs and tables
-* Users can now enter an endless number of product codes and categories as data_filters when applicable.
-* Allow user to open Cafe24 "search page" via ProductViewer entry box. 
-* Users can now edit list of numbers to be ignored when presenting order_count data (Count of Orders, Breakdown by Customer's Nth Order).
-* Limit of N Breakdown option has been increased to 20.
-* Rewrite settings descriptions
-* Delete buttons added for Events and Ignore Phone Numbers lists in Settingsmanager
+### Databases
+* Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"
+* Added "Add Rows" and "Update Columns" functions
+* Small UI adjustments
+* Allow for date-range export of Databases
+* Allow for JSON (pickled) and Pickle (as dataframe) exports
 
-**Queries**
-* Count of Cancels by Item Query Added
-* For Count of Orders breakdown "Customer's Nth Order", N Breakdowns is now applied
-* Allow user to choose whether to use the same breakdown list for comparisons, or for the app to generate a new list 
+### Cafe24 Manager
+* New module added called Cafe24 Manager, allowing users to directly interact with Cafe24 API and use data to update
+databases 
 
-**Bug Fixes**
-* Korean text in graph legend, graph annotations and event labels will no longer display as glitched "boxes"
-* Vertical scrollbar is no longer invisible in AnalysisPage Datatable
-* Results in Datatable are now aligned to the right for better readability 
-* Consider refactoring of "events viewer" in settingsmanager to a separate class.
+### Analysis Page/Graph/Data Table
+* None
 
-**Back-End**
-* Completely eliminate usage of ini file for user-editable settings, and convert to a pickle file like pagepresets. This should make code more readable, and most importantly allow Korean characters for events, and other settings. 
-* Rewrite all widget internal config keys back to underscored style
-* Move setdatesonload setting to querypanel
+### Query Panel/Queries
+* Allow data-filter of phone numbers
+* Include "count_of_orders" breakdown in Revenue By Order metric
+* Include "count_of_orders" breakdown in Order Size metric
+
+### Product Viewer
+* None
+
+### Settingsmanager
+* None
+
+### Multigrapher
+* None
+
+### Bug Fixes
+* Too many to list
+
+### Back-End 
+* Refactoring and simplification of DBManager back-end, "exceltodataframe" module deprecated
+* Move engines from AppWidget module to their respective widget modules
+
+### Misc.
