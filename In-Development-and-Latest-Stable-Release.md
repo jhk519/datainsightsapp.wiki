@@ -11,6 +11,7 @@
 * Added "Add Rows" and "Update Columns" functions *Complete*
 * Small UI adjustments *Complete*
 * Allow for date-range export of Databases *Complete*
+* Allow for JSON (pickled) and Pickle (as dataframe) exports *Complete*
 
 ### Cafe24 Manager
 * New module added called Cafe24 Manager, allowing users to directly interact with Cafe24 API and use data to update
