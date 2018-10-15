@@ -7,10 +7,13 @@
 * Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name
 
 ### Databases
-* Cafe24 API for automatic DB updates 
 * Eliminated "Append, "regen all" and "update all" functions, as well as "customer DB" and "referral DB"  *Complete*
 * Added "Add Rows" and "Update Columns" functions *Complete*
 * Allow for date-range export of Databases
+
+### Cafe24 Manager
+* New module added called Cafe24 Manager, allowing users to directly interact with Cafe24 API and use data to update
+databases *Complete*
 
 ### Analysis Page/Graph/Data Table
 
