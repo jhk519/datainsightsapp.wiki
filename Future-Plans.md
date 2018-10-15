@@ -36,6 +36,7 @@
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
 * Implement generators wherever possible to reduce load on memory
 * Implementation of ttk widgets and ttk.Style 
+* Move datatype handling to queries.main rather than each query function.
 
 ### Misc.
 * Improved Manual on Wiki
