@@ -8,27 +8,30 @@
 
 
 ### Server
+* Automate Order data updates within server
+* Automate refresh of Cafe24 API Access tokens
 
 ### JandiBot
 * JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
 
 ### Databases
-
+* Allow for "database" update from server directly 
 
 ### Cafe24 Manager
-
+* Pull Encrypted tokens from server rather than on-disk
 
 ### Analysis Page/Graph/Data Table
 
 
 ### Query Panel/Queries
-
+* For aggregation-type, add options for "MIN", and "MAX" 
+* Allow breakdowns via SKU 
 
 ### Product Viewer
 
 
 ### Settingsmanager
-
+* Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates"
 
 ### Multigrapher
 
