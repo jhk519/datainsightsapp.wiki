@@ -9,6 +9,8 @@
 
 ### Server
 
+### JandiBot
+* JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
 
 ### Databases
 
