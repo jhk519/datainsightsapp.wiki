@@ -18,7 +18,7 @@
 * *In-Progress* Allow for "database" update from server directly 
 
 ### Cafe24 Manager
-* Cafe24 Encrypted Tokens are pulled from server rather than read on-disk
+* Cafe24 Encrypted Tokens are now pulled from server rather than read on-disk
 
 ### Analysis Page/Graph/Data Table
 
