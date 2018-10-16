@@ -32,7 +32,7 @@
 
 
 ### Bug Fixes
-
+* Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
 
 ### Back-End 
 
