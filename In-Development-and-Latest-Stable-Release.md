@@ -9,7 +9,7 @@
 
 ### Server
 * *In-Progress* Automate Order data updates within server
-* *In-Progress* Automate refresh of Cafe24 API Access tokens
+* Automate refresh of Cafe24 API Access tokens
 
 ### JandiBot
 * JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
