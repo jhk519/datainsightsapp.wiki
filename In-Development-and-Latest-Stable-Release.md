@@ -25,6 +25,7 @@
 ### Query Panel/Queries
 * *In-Progress* For aggregation-type, add options for "MIN", and "MAX" 
 * *In-Progress* Allow breakdowns via SKU 
+* *In-Progress* Add new metric for Item shipping times
 
 ### Product Viewer
 
