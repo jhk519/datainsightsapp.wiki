@@ -11,7 +11,6 @@
 * Re-implement Sellmate stock data for products
 * Allow for "database" update from server directly 
 * Implement more robust customer "id" algorithm
-* Allow for date-range export of Databases
 
 ### Analysis Page/Graph/Data Table
 * Allow user to have an "ongoing" Excel to add data and graphs to before exporting all together.
