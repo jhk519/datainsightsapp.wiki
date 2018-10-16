@@ -33,6 +33,7 @@
 
 ### Bug Fixes
 * Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
+* Fixed bug where updating columns in DBManager would add duplicate rows in certain cases
 
 ### Back-End 
 
