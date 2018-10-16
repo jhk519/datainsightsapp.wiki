@@ -34,6 +34,7 @@
 ### Bug Fixes
 * Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
 * Fixed bug where updating columns in DBManager would add duplicate rows in certain cases
+* Fixed bug where logging (and some functions) would fail if Korean text was present in file paths
 
 ### Back-End 
 
