@@ -29,12 +29,10 @@
 
 ### Product Viewer
 
-
 ### Settingsmanager
 * *In-Progress* Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates"
 
 ### Multigrapher
-
 
 ### Bug Fixes
 * Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
@@ -42,7 +40,7 @@
 * Fixed bug where logging (and some functions) would fail if Korean text was present in file paths
 
 ### Back-End 
-
+* Improved handling of Cafe24 requests in Cafe24Manager
 
 ### Misc.
 
