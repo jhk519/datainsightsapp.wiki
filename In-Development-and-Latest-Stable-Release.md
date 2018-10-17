@@ -15,7 +15,7 @@
 * JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
 
 ### Databases
-* *In-Progress* Allow for "database" update from server directly 
+* Allow for "database" update from server directly 
 
 ### Cafe24 Manager
 * Cafe24 Encrypted Tokens are now pulled from server rather than read on-disk
