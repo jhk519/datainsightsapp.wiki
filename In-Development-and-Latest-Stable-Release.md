@@ -19,7 +19,7 @@
 
 ### Cafe24 Manager
 * Cafe24 Encrypted Tokens are now pulled from server rather than read on-disk
-* Dates for requests are now set from 2 weeks back to today
+* Dates for requests are now set from 7 days back to today
 
 ### Analysis Page/Graph/Data Table
 
