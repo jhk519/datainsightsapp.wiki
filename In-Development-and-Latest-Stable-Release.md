@@ -8,7 +8,7 @@
 
 
 ### Server
-* *In-Progress* Automate Order data updates within server
+* Automate Daily Order data updates within server
 * Automate refresh of Cafe24 API Access tokens
 
 ### JandiBot
