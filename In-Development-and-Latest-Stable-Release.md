@@ -8,14 +8,14 @@
 
 
 ### Server
-* Automate Daily Order data updates within server
-* Automate refresh of Cafe24 API Access tokens
+* Automate hourly update of daily orders
+* Automate hourly refresh of Cafe24 API Access tokens
 
 ### JandiBot
 * JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
 
 ### Databases
-* Allow for "database" update from server directly 
+* Allow for "database" update of 7 days data from server directly 
 
 ### Cafe24 Manager
 * Cafe24 Encrypted Tokens are now pulled from server rather than read on-disk
