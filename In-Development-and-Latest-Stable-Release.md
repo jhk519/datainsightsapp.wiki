@@ -30,7 +30,7 @@
 ### Product Viewer
 
 ### Settingsmanager
-* *In-Progress* Allow user to set "TODAY", "YESTERDAY", and other more useful options for "auto-set dates"
+* For startup of Analysis Page, setting added where users can choose how many days back from "today" to set the "End Date" automatically
 
 ### Multigrapher
 
