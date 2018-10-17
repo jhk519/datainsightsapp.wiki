@@ -13,6 +13,7 @@
 
 ### JandiBot
 * JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
+* JandiBot will now send a short hourly report on the days sales
 
 ### Databases
 * Allow for "database" update of 7 days data from server directly 
