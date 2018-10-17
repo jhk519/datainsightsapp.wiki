@@ -37,6 +37,8 @@
 ### Multigrapher
 
 ### Bug Fixes
+* *IN_PROGRESS* Fix bug where numbers from API are represented as strings.
+* *IN_PROGRESS* Fix bug where orders with retracted payments are still counted in server tasks
 * Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
 * Fixed bug where updating columns in DBManager would add duplicate rows in certain cases
 * Fixed bug where logging (and some functions) would fail if Korean text was present in file paths
