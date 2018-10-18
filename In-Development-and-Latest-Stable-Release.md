@@ -6,6 +6,7 @@
 
 ### General
 * Apply truly flexible product-search functionality that can use H-Code, P-Code or Product Name
+* **ALL REFERENCES TO DEVICE (PC, Mob, App) FOR ORDER DATA WILL BE ELIMINATED DUE TO INCONSISTENCIES IN RAW SOURCE DATA**
 
 ### Server
 
