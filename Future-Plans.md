@@ -39,6 +39,7 @@
 * Implement generators wherever possible to reduce load on memory
 * Implementation of ttk widgets and ttk.Style 
 * Move datatype handling to queries.main rather than each query function.
+* Fix bug where orders with retracted payments are still included in order/item counts in Jandi bot reports
 
 ### Misc.
 * Improved Manual on Wiki
