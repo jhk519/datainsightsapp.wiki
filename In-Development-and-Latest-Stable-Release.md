@@ -25,6 +25,7 @@
 ### Analysis Page/Graph/Data Table
 
 ### Query Panel/Queries
+* Pageviews now offers breakdown option of PC or Mobile
 * *In-Progress* For aggregation-type, add options for "MIN", and "MAX" 
 * *In-Progress* Allow breakdowns via SKU 
 * *In-Progress* Add new metric for Item shipping times
@@ -37,7 +38,7 @@
 ### Multigrapher
 
 ### Bug Fixes
-* *IN_PROGRESS* Fix bug where numbers from API are represented as strings.
+* Fix bug where financial figures pulled from Cafe24 API were represented as strings, causing compatibility errors
 * *IN_PROGRESS* Fix bug where orders with retracted payments are still counted in server tasks
 * Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
 * Fixed bug where updating columns in DBManager would add duplicate rows in certain cases
