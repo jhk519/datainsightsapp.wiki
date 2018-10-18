@@ -16,7 +16,8 @@
 * JandiBot will now send a short hourly report on the days sales
 
 ### Databases
-* Allow for "database" update of 7 days data from server directly 
+* Allow for "database" update of N (user choose up to 7 days) days data from server directly 
+* Traffic Database now offers PC or Mobile pageviews. Data related to app traffic is no longer available. 
 
 ### Cafe24 Manager
 * Cafe24 Encrypted Tokens are now pulled from server rather than read on-disk
