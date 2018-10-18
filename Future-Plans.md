@@ -29,6 +29,8 @@
 ### Bugs
 * Events do not display properly if results are aggregated 
 * Orders with retracted payments are still included in order/item counts in Jandi bot reports
+* Analysis Queries regarding "Categories" are not usable because of no data
+* In some cases, "Add Orders From Server (1 = Today Only)" function fails.
 
 ### Back-End
 * Refactor settingsmanager to work with basic objects (dict, list, booleans) at its core, rather than tkinter StVars. 
