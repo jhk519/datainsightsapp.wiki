@@ -47,7 +47,7 @@
 ### Misc.
 
 -----------
-## *Latest Release*
+## *Previous Release*
 **Version**: v0.4.2.0
 
 **Date**: 2018/10/15
