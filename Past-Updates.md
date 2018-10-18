@@ -1,5 +1,58 @@
 ## Changelog
 
+### Version: v0.4.3.0
+
+**Date**: 2018/10/18
+#### Notes:
+
+### General
+* None
+
+### Server
+* Automate hourly update of daily orders
+* Automate hourly refresh of Cafe24 API Access tokens
+
+### JandiBot
+* JandiBot now offers "/bot all" command that combines revenue, orders and items data for each date. 
+* JandiBot will now send a short hourly report on the days sales
+
+### Databases
+* Allow for "database" update of N (user choose up to 7 days) days data from server directly 
+* Traffic Database now offers PC or Mobile pageviews. Data related to app traffic is no longer available. 
+
+### Cafe24 Manager
+* Cafe24 Encrypted Tokens are now pulled from server rather than read on-disk
+* Dates for requests are now set from 7 days back from 'today'
+
+### Analysis Page/Graph/Data Table
+* None
+
+### Query Panel/Queries
+* Pageviews now offers breakdown option of PC or Mobile
+
+### Product Viewer
+* None
+
+### Settingsmanager
+* For startup of Analysis Page, setting added where users can choose how many days back from "today" to set the "End Date" automatically
+
+### Multigrapher
+* None
+
+### Bug Fixes
+* Fixed bug where financial figures pulled from Cafe24 API were represented as strings, causing compatibility errors
+* Fixed bug where product viewer fails when option text has no comma ("black" instead of "black,one")
+* Fixed bug where updating columns in DBManager would add duplicate rows in certain cases
+* Fixed bug where logging (and some functions) would fail if Korean text was present in file paths
+
+### Back-End 
+* Improved handling of Cafe24 requests in Cafe24Manager
+
+### Misc.
+* None
+
+-----
+
 ### Version: v0.4.2.0
 
 **Date**: 2018/10/15
@@ -49,6 +102,8 @@ databases
 
 ### Misc.
 
+-----
+
 ### **Version**: v0.4.1.0
 **Date**: 2018/10/08
 #### Notes:
@@ -84,6 +139,8 @@ databases
 * Rewrite all widget internal config keys back to underscored style
 * Move setdatesonload setting to querypanel
 
+-----
+
 ### **Version**: v0.4.0.0
 **Release Date**: 2018/10/03
 #### Notes:
@@ -116,6 +173,8 @@ databases
 **Back-End**
 * Too many changes to list here.
 
+-----
+
 ### **Version**: v0.3.0.0
 **Release Date**: 2018/09/12
 
@@ -145,6 +204,8 @@ per preset "page", with further options to rename, delete or rearrange slots and
 * Create generic pop-up class 
 * Create parent class for all project widgets (note: should integrate above popup class) 
 
+-----
+
 ### **Version**: v0.2.10.7
 
 **Release Date**: 2018/07/22
@@ -168,6 +229,8 @@ per preset "page", with further options to rename, delete or rearrange slots and
 
 **Back-End**
  - Comprehensive coverage of debug logging
+
+-----
 
 ### **Release Version**: v0.2.10.0
 
