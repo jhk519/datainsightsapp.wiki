@@ -14,6 +14,7 @@
 ### JandiBot
 * JandiBot Dog Mascot has been changed to Chuuchuu the dog
 * JandiBot now outputs top ten products by sales quantity, gross revenue and net revenue (after discount)
+* JandiBot now features a photo of minor details for the first product in Sales Quantity TOP 10
 
 ### Databases
 
