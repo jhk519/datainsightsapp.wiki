@@ -23,10 +23,10 @@
 
 
 ### Analysis Page/Graph/Data Table
-* Allow user to have an "ongoing" Excel to add data and graphs to before exporting all together.
+* *In-Progress* Allow user to have an "ongoing" Excel to add data and graphs to before exporting all together.
 
 ### Query Panel/Queries
-* For aggregation-type, add options for "MIN", and "MAX" 
+* *In-Progress* For aggregation-type, add options for "MIN", and "MAX" 
 
 ### Product Viewer
 
@@ -35,14 +35,14 @@
 
 
 ### Multigrapher
-* Allow Export of Multigraph update results in table form 
+* *In-Progress* Allow Export of Multigraph update results in table form 
 
 
 ### Bug Fixes
-* Fix bug where orders with retracted payments are still included in order/item counts in Jandi bot reports
+* *In-Progress* Fix bug where orders with retracted payments are still included in order/item counts in Jandi bot reports
 
 ### Back-End 
-* Move datatype handling to queries.main rather than each query function.
+* *In-Progress* Move datatype handling to queries.main rather than each query function.
 
 
 ### Misc.
